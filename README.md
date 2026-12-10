@@ -61,7 +61,7 @@ Core keyword search and discovery are free and work without AI. For optional AI 
 
 **Mac** (Apple silicon, macOS 14 or later). Download [Conceptions.dmg](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions.dmg), open it and drag Conceptions to Applications, then open it. Conceptions opens in your browser.
 
-**From source.** In the source repository, see `docs/USER-GUIDE.md` for the user guide, `CHANGELOG.md` for release notes, `CONTRIBUTING.md` for contributor setup, `docs/ARCHITECTURE.md` and `docs/ENGINEERING-PRACTICE.md` for technical reference, `SECURITY.md` for security and key handling, and `CODE_OF_CONDUCT.md`. To run from source on macOS with Python 3.11 or later, open `Start.command` in the repository root.
+[Release notes](https://github.com/mzyphur/Conceptions-downloads/releases)
 
 ## Join us
 
@@ -74,6 +74,4 @@ Copyright (c) 2026 Instats Holdings Pty Ltd and the Conceptions contributors. Re
 third-party material and the Instats marks that are not covered by this license, are in [NOTICE](NOTICE) and
 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
-To download or share the mac app use the following link:
-
-https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions.dmg
+**Download:** [Conceptions.dmg for Mac](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions.dmg)
