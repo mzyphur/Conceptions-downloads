@@ -63,6 +63,7 @@ Core keyword search and discovery are free and work without AI. For optional AI 
 
 [Release notes](https://github.com/mzyphur/Conceptions-downloads/releases)
 
+Latest version: Conceptions 2.0.5, released 11 December 2026. [Release notes](https://github.com/mzyphur/Conceptions-downloads/releases/tag/v2.0.5)
 ## Join us
 
 Research intelligence shouldn't depend on what an institution can afford. All of the Conceptions code is open source, under your choice of the MIT or Apache 2.0 license, and we invite the research community to build it with us. Add the funders in your part of the world, improve how it links researchers to their work, or show us a question it should answer better.
