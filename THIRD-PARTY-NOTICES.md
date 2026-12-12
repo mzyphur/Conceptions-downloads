@@ -7,7 +7,7 @@ The material below is bundled or attributed under its own terms. `NOTICE` lists 
 
 | Material | Files | License | Source |
 |---|---|---|---|
-| Montserrat font, weights 400, 500, 600 and 700 | `frontend/assets/fonts/montserrat-*.ttf` | SIL Open Font License 1.1 (text in `frontend/assets/fonts/OFL.txt`) | Copyright 2011 The Montserrat Project Authors, https://github.com/JulietaUla/Montserrat |
+| Montserrat font, weights 400, 500, 600 and 700, and 300 italic | `frontend/assets/fonts/montserrat-*.ttf` | SIL Open Font License 1.1 (text in `frontend/assets/fonts/OFL.txt`) | Copyright 2011 The Montserrat Project Authors, https://github.com/JulietaUla/Montserrat |
 | Instats logo | `frontend/assets/instats-logo.svg` | Not licensed. Instats trademark, excluded from MIT and Apache-2.0. Forks must remove or replace it. | Instats |
 | Opening sound | `mac/opening.m4a`, `Conceptions.app/Contents/Resources/opening.m4a` | Public domain | Opening: George Gershwin, Rhapsody in Blue (1924 jazz band version), performed by the United States Marine Band, 2018; a work of the US federal government, public domain (Wikimedia Commons file US_Marine_Band_Rhapsody_in_Blue.oga). |
 | Python 3.13 runtime, in the Mac app only | `Conceptions.app/Contents/Resources/python` | Python Software Foundation License 2.0. The libraries built into it keep their own permissive licenses, and their texts are in `python/lib/python3.13/LICENSE.txt` inside the app | python-build-standalone release 20261124, https://github.com/astral-sh/python-build-standalone |
