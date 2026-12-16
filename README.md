@@ -47,7 +47,7 @@ Choose **Classifications** beside a result or selection count to group records b
 
 [User guide](https://github.com/mzyphur/Conceptions-downloads/blob/main/docs/USER-GUIDE.md) · [Release notes](CHANGELOG.md) · [Data and privacy](SECURITY.md) · [Classification methods and model credits](docs/sources/field-classifications.md)
 
-Conceptions is free for noncommercial personal use and qualifying university work. Business use, including evaluation, requires [prior written permission from Instats](NOTICE). [Contact Instats](https://instats.ai) to request permission.
+Conceptions is free for personal, noncommercial use and qualifying university work. Business use, including internal evaluation, and paid consulting require [prior written permission from Instats Holdings Pty Ltd](NOTICE). Government agencies and other organizations outside the university permission also need written permission. [Contact Instats](https://instats.ai) to request permission.
 
 On an Apple silicon Mac running macOS 14 or later, review the [license terms](NOTICE) before installing. [Download Conceptions.dmg](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions.dmg) and open the disk image. Drag Conceptions to Applications and open it there. Choose **Tour → Tour of Conceptions** for a guided introduction. Open **Help → Conceptions Help** for the full guide offline.
 
