@@ -1,0 +1,104 @@
+Conceptions
+Copyright (c) 2026 Instats Holdings Pty Ltd and the Conceptions contributors.
+
+Conceptions Personal and University License 1.0
+Instats Holdings Pty Ltd (ACN 663 283 770)
+
+1. Scope
+This license covers the proprietary software and documentation that Instats
+Holdings Pty Ltd (Instats) supplies with this license and has the right to
+license on these terms. It applies only to releases that include these terms.
+Instats and the other rights holders retain ownership of their work.
+
+2. Free personal and university use
+Instats grants a worldwide, nonexclusive, royalty-free license to install
+and run unmodified copies of this release for the following purposes.
+
+(a) Individuals may use it for personal, noncommercial purposes, including
+independent study and research. Work performed for a business or client
+does not qualify as personal use, even on a personal device.
+
+(b) A university recognized as such by the relevant education authority,
+whether public or private, may use it for its teaching, academic research,
+grant development, research management and internal administration.
+Its staff, students and appointed researchers may use it for these purposes.
+The university may deploy unmodified copies internally to those users,
+including on managed devices. It must keep the notices intact and give
+users these terms. Separately incorporated affiliates, spinouts, sponsors
+and partner organizations do not qualify by affiliation alone.
+
+A salary, tuition, grant or industry sponsorship alone does not disqualify
+university use. University-led research remains eligible if the university
+retains academic control and the right to publish the findings, subject to
+ordinary confidentiality and patent review. The commercial sponsor receives
+no right to use the software. Paid consulting, client services and research
+performed as a commercial service for a customer require separate permission,
+including when undertaken through a university.
+
+Licensed users may make reasonable backups and continue using this release
+under these terms.
+
+3. Uses requiring prior permission
+Any use beyond section 2 requires separate prior written permission from
+Instats, subject to section 4. This includes internal business use, commercial
+evaluation, product development and work for a paying client. Other
+organizations may request permission for their institutional use without
+any presumption that a fee will apply.
+
+Except as permitted above, you need prior written permission to distribute,
+sell, sublicense, modify or republish the proprietary software, offer it
+as a hosted service or incorporate its code into another product.
+You may share the official download link. No rights to use the Instats or
+Conceptions branding for your own products or to imply endorsement are granted.
+
+4. Other rights and materials
+These terms do not restrict rights under applicable law or separate
+licenses. Third-party code, models, fonts, data and other materials retain their own terms. Where
+those terms apply, they govern the relevant material. See the notices below
+and THIRD-PARTY-NOTICES.md. These terms do not restrict lawful independent
+development or any statutory right that cannot be excluded by agreement.
+
+5. Research and optional services
+You may share your own research and reports. Instats claims no ownership of
+your inputs or results under this license. You remain responsible for the
+rights and terms applicable to source records, content and services you use.
+Optional AI, API and other services may require separate accounts, agreements
+or fees. This license does not promise access to those services or updates.
+
+6. Legal protections
+Nothing here excludes, restricts or changes any nonwaivable right, guarantee
+or remedy, including under the Australian Consumer Law where applicable.
+
+Additional notices
+
+Component license texts are provided in LICENSE-MIT and LICENSE-APACHE.
+Each applies only to material offered under its terms.
+
+The Instats and Conceptions names, wordmarks and logos are trademarks of Instats Holdings Pty Ltd.
+They are not covered by the license above.
+
+Third-party material
+
+This product bundles third-party material under its own licenses, listed below.
+
+Montserrat font (frontend/assets/fonts/montserrat-*.ttf) - SIL Open Font License 1.1.
+  Copyright 2011 The Montserrat Project Authors. https://github.com/JulietaUla/Montserrat
+  The license is next to the fonts in frontend/assets/fonts/OFL.txt.
+
+OpenAPC journal payment summary (backend/data/openapc-venue-summary.json) - ODbL 1.0.
+  Contains information from OpenAPC, https://github.com/OpenAPC/openapc-de .
+  Database: https://opendatacommons.org/licenses/odbl/1-0/
+  Contents: https://opendatacommons.org/licenses/dbcl/1-0/
+  See backend/data/openapc-venue-summary.md for the source and method.
+
+Material not covered by the license above
+
+The Instats logo in frontend/assets/instats-logo.svg is reserved to Instats.
+Use of the logo requires separate permission.
+
+Research records from public services
+
+Conceptions retrieves records at run time from public services, including NIH RePORTER, NSF
+Award Search, UKRI Gateway to Research, EU CORDIS, Crossref, Europe PMC and Grants.gov. Those
+records, and any copies of them kept in this repository or in exported briefings, remain subject
+to the terms of the service that supplied them.
