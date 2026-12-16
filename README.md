@@ -51,7 +51,7 @@ Conceptions is free for personal, noncommercial use and qualifying university wo
 
 On an Apple silicon Mac running macOS 14 or later, review the [license terms](NOTICE) before installing. [Download Conceptions.dmg](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions.dmg) and open the disk image. Drag Conceptions to Applications and open it there. Choose **Tour → Tour of Conceptions** for a guided introduction. Open **Help → Conceptions Help** for the full guide offline.
 
-Latest version: Conceptions 2.4.5, released 16 December 2026. [Release notes](https://github.com/mzyphur/Conceptions-downloads/releases/tag/v2.4.5)
+Latest version: Conceptions 2.4.6, released 16 December 2026. [Release notes](https://github.com/mzyphur/Conceptions-downloads/releases/tag/v2.4.6)
 ## What we stand for
 
 - **Independent research.** Anyone can use Conceptions for personal, noncommercial research without a university affiliation.
