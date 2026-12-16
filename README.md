@@ -1,7 +1,3 @@
-# Conceptions 2.4.5 for Mac
-
-[Download 2.4.5 for Mac](https://github.com/mzyphur/Conceptions-downloads/releases/download/v2.4.5/Conceptions.dmg) · [User guide](docs/USER-GUIDE.md) · [Release notes](CHANGELOG.md) · [Data and privacy](SECURITY.md) · [License terms](NOTICE)
-
 <p align="center">
   <img alt="Conceptions, powered by instats.ai" src="docs/images/banner.png" width="100%">
 </p>
@@ -33,19 +29,19 @@ Core search works without AI. Personal noncommercial use and qualifying universi
 5. To compare records side by side, tick two to five of one kind and choose **Compare**. To find opportunities, open **Find funding**, set **Applying as**, and choose **Search funders**. A connected assistant can also run comparisons and find calls in this window.
 6. Use **Save** for a search or list, **Save selected** for checked records, and **Download** under an Intelligence answer for a briefing with citations.
 
-Chat and Intelligence show progress and elapsed time while you wait. **Stop** keeps earlier replies and completed checked work, marked partial. Chat and Intelligence can use up to 500 evidence records across tabs and searches. A selected paper and its metrics count separately. [Read the user guide](docs/USER-GUIDE.md) for selection, comparisons and recovery.
+Chat and Intelligence show progress and elapsed time while you wait. **Stop** keeps earlier replies and completed checked work, marked partial. Chat and Intelligence can use up to 500 evidence records across tabs and searches. A selected paper and its metrics count separately. Open **Help → Conceptions Help** for selection, comparisons and recovery.
 
 For another search, open **Searching for** and choose **Grants**, **Publications** or another type. Enter a topic, a researcher or an award number.
 
-To work from Claude Desktop, open Conceptions from Applications and choose **Account → Connect Claude**, then **Install** in Claude on the first connection. [Connect an assistant](docs/USER-GUIDE.md#connect-your-assistant).
+To work from Claude Desktop, open Conceptions from Applications and choose **Account → Connect Claude**, then **Install** in Claude on the first connection. See **Connect your assistant** in **Help → Conceptions Help**.
 
-In Creative outputs, compare school records with repository evidence. Open a count to check the works and source fields behind it. [Compare creative outputs](docs/USER-GUIDE.md#compare-creative-outputs).
+In Creative outputs, compare school records with repository evidence. Open a count to check the works and source fields behind it. See **Compare creative outputs** in **Help → Conceptions Help**.
 
 ## Connect sources when you need them
 
-Open **Sources and APIs → Your keys (optional)** to add your own keys. You can search OpenAlex and OpenAIRE without personal keys. If a publication comparison needs another page of OpenAlex records, add a free OpenAlex key and rerun it. A USPTO key enables US patent searches. A CORE key adds CORE publications. A Semantic Scholar key gives you your own request allowance. An Instats key lets you choose **Instats Model 7** in the AI picker. Saved keys stay in your system credential store. [Manage source keys](docs/USER-GUIDE.md#add-your-own-source-keys).
+Open **Sources and APIs → Your keys (optional)** to add your own keys. You can search OpenAlex and OpenAIRE without personal keys. If a publication comparison needs another page of OpenAlex records, add a free OpenAlex key and rerun it. A USPTO key enables US patent searches. A CORE key adds CORE publications. A Semantic Scholar key gives you your own request allowance. An Instats key lets you choose **Instats Model 7** in the AI picker. Saved keys stay in your system credential store. See **Add your own source keys** in **Help → Conceptions Help**.
 
-Choose **Classifications** beside a result or selection count to group records by research field or UN Sustainable Development Goal. Open a count to check the records behind it. Source labels and published mappings work without a download. For suggestions from grant and publication text, download the optional model in **Account → Settings → Local intelligence**. [Local intelligence](docs/USER-GUIDE.md#local-intelligence).
+Choose **Classifications** beside a result or selection count to group records by research field or UN Sustainable Development Goal. Open a count to check the records behind it. Source labels and published mappings work without a download. For suggestions from grant and publication text, download the optional model in **Account → Settings → Local intelligence**. See **Local intelligence** in **Help → Conceptions Help**.
 
 ## Install
 
@@ -55,6 +51,7 @@ Conceptions is free for noncommercial personal use and qualifying university wor
 
 On an Apple silicon Mac running macOS 14 or later, review the [license terms](NOTICE) before installing. [Download Conceptions.dmg](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions.dmg) and open the disk image. Drag Conceptions to Applications and open it there. Choose **Tour → Tour of Conceptions** for a guided introduction. Open **Help → Conceptions Help** for the full guide offline.
 
+Latest version: Conceptions 2.4.5, released 16 December 2026. [Release notes](https://github.com/mzyphur/Conceptions-downloads/releases/tag/v2.4.5)
 ## What we stand for
 
 - **Independent research.** Anyone can use Conceptions for personal, noncommercial research without a university affiliation.
@@ -75,3 +72,7 @@ Conceptions is free for personal, noncommercial use and for qualifying universit
 Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations outside the university permission also need written permission. Optional services may cost extra.
 
 See [NOTICE](NOTICE) for the full terms and [third-party notices](THIRD-PARTY-NOTICES.md) for the software, data, fonts and optional model.
+
+[Review the free use terms](NOTICE) before downloading.
+
+**Download:** [Conceptions.dmg for Mac](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions.dmg)
