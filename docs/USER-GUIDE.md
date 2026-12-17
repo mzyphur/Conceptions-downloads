@@ -2,11 +2,11 @@
 
 ## Install the Mac app and run your first search
 
-Review the [license terms](../NOTICE) before installing. This release is free for personal, noncommercial use and qualifying university work. Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations outside the university permission also need written permission. Optional services may cost extra. See **Account → About Conceptions** for the license terms.
+Review the [license terms](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.7/LICENSE) before installing. This release is free for personal, noncommercial use and qualifying university work. Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations outside the university permission also need written permission. Optional services may cost extra. See **Account → About Conceptions** for the license terms.
 
 Find a grant on your topic and check the award at its source.
 
-1. On an Apple silicon Mac with macOS 14 or later, locate the Conceptions 2.4.5 disk image supplied by Instats.
+1. On an Apple silicon Mac with macOS 14 or later, [download Conceptions.dmg](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions.dmg).
 2. Open the disk image, drag **Conceptions** to **Applications** and open it there. Click or press any key to skip the opening.
 3. Choose **Grants**, use **Keyword** for a search without AI, type “river restoration” and choose **Search**. Results appear as each source answers.
 4. Open a grant by its title. Every value names its source. Open a source tag to see what the source reported and when, or choose **Official record ↗** to read the award on the source's website.
@@ -21,7 +21,7 @@ Live searches need an internet connection. To explore without one, choose **See 
 - [Find papers and other outputs](#outputs), [compare creative outputs](#compare-creative-outputs) or [group records by goal or field](#group-records-by-goal-or-field).
 - [Find researchers](#researchers-and-institutions), [compare departments](#compare-university-units) or [compare institutions](#compare-institutions-on-publications).
 - [Explore Metrics](#metrics), [check the method](#method) or [look up a calculation](#how-figures-are-calculated).
-- [Ask in Chat or Intelligence](#intelligence-and-chat), [dictate a question](#speak-into-a-text-box) or [connect an assistant](#assistant-connection).
+- [Connect an AI service](#connect-an-ai-service), [ask in Chat or Intelligence](#intelligence-and-chat), [dictate a question](#speak-into-a-text-box) or [connect an assistant](#assistant-connection).
 - [Report on researchers](#researcher-reports), [save a comparison](#save-an-institution-comparison-brief) or [report on selected records](#reports-on-selected-grants-and-papers).
 - [Save and share work](#save-and-share-your-work), [check for new results](#check-for-new-results) or [reopen a conversation](#keep-reopen-and-rename-conversations).
 - [Take a tour](#tour-and-navigation), [use the Mac window](#use-the-mac-window-and-menus) or [manage local data](#privacy-and-recovery).
@@ -32,11 +32,11 @@ Choose what to search for, then type a question or keywords and press Enter.
 
 ### Search by topic, question or identifier
 
-1. Choose one or more types below the search box. Use **Grants** for awarded funding or **Publications**, **Datasets**, **Patents**, **Clinical trials** and **Policy documents** for research outputs. After a search, change types under **Searching for**.
+1. Grants is selected the first time you open Conceptions, so you can type a topic and press Enter or click **Search** for a keyword search without AI. To search other records, choose one or more types below the search box. Use **Grants** for awarded funding or **Publications**, **Datasets**, **Patents**, **Clinical trials** and **Policy documents** for research outputs. After a search, change types under **Searching for**.
 2. Enter a topic, paste an abstract or type a name. Choose **Search**. To limit grants to an institution, set **Institutions** under **Sources and APIs**. A name in the search box searches the text.
 3. Open **Grants** for awards or **Outputs** for the other types. For a person, try a surname or a full name. **Investigator match** marks grants that list the person. If none appear, open **Details** and choose **Search investigator fields** when it is offered.
 
-Choose a card under **Try an example question** for a live search. **Earlier searches** reopens recent work. Choose the Conceptions logo for **New search**.
+Choose a card under **Try an example question** for a live search. Open **Earlier searches** to revisit up to 12 recent searches from this session. Choose **New search** beside **Tour**, or the Conceptions logo, to start again.
 
 ### Look up an exact award and its papers
 
@@ -48,7 +48,11 @@ For an OpenAIRE award, select **OpenAIRE** and enter the award code or use `open
 
 Open **Sources and APIs** in the top bar. Under **Award sources**, check individual sources, choose **All sources** or use **Only direct funders** to leave out collections from multiple funders. **OpenAIRE funder** narrows that collection to one funder. **Crossref grant records** finds awards deposited with Crossref.
 
-Set **Start year** with four digits in **From** or **To**. Use **Exclude terms** to omit unwanted topics and **Records per source** to change how many awards to retrieve. **Keyword + AI** can return up to twice that number. Choose **Done** and run the search. These settings apply to grants.
+Set **Start year** with four digits in **From** or **To**, and use **Exclude terms** to omit unwanted topics. **Records per source** is blank (**All**) by default and reads every matching award each source returns. Type a number to cap each source for a quick sample (with a cap, **Keyword + AI** can return up to twice that number), or clear it to read all matching awards again. Choose **Done** and run the search. These settings apply to grants.
+
+Choose **Reset sources and filters** to select every available award and linked publication source, clear years, institutions, excluded terms, ARC filters and the OpenAIRE funder, and clear **Records per source** back to **All**. Your query, record types, search plan and API keys stay unchanged. Choose **Done**, then **Search**. Chat, Intelligence and connected assistants can show you where to reset the settings. You press the button yourself.
+
+For ARC grants, type part of a name or an abbreviation such as “UniMelb” under **Institutions**. Choose **The University of Melbourne** by clicking it or using the arrow keys and Enter. Add another name after a comma. The suggestions use the local ARC list of administering institutions. For ARC-only grant searches in Chat or Intelligence, confirm the full name when asked. If the list is unavailable, or for another funder, use the exact name the funder lists. Capitalization doesn’t matter. Check the spelling before interpreting an empty result.
 
 ### Read every ARC grant for institutions and years
 
@@ -64,7 +68,7 @@ With ARC alone selected, enter two- or four-digit primary field codes in **ARC f
 
 Use **Keyword** for your words, **Keyword + AI** to add terms the AI writes, or **AI only** for those terms. For example, a search for bushfires could also find work on wildfires.
 
-1. Open **AI**, choose a **Model** and, if offered, a **Thinking level**. Follow the setup or sign-in instructions for the service you choose. If Instats AI is unavailable, choose **Close** to keep your previous model. To use Instats AI, [add your Instats API key](#use-your-instats-api-key).
+1. Open **AI**, choose a **Model** and, if offered, a **Thinking level**. Follow the setup or sign-in instructions for the service you choose. To use Instats AI, [add your Instats API key](#use-your-instats-api-key).
 2. Choose the search plan beside the query. To have the service order and summarize the results, check **Also use AI to rank results and write a summary**.
 3. In **Sources and APIs**, choose **Review search terms before searching** to edit AI terms. Enter a **Research topic**, choose a **Planning method** and select **Preview plan**. Edit or deselect phrases, then choose **Search with these terms**.
 
@@ -84,21 +88,27 @@ Open **Sources and APIs → Your keys (optional)**. Choose **Add key** beside th
 
 Use **Replace key** to change a key or **Remove** and **Remove key** to delete it.
 
+### Connect an AI service
+
+In **Sources and APIs → Your keys (optional) → AI services**, add and save a key from OpenAI, Anthropic, Google Gemini, xAI, Mistral or Instats. Choose **Test connection** to send a short example without your research data. Saving a key does not run the test.
+
+In **AI**, check the connection and model before sending. **Automatic** prefers the signed-in command-line tool for your chosen service when available. Otherwise it can use your saved key. Choose **CLI** or **API key** to use only that connection. Conceptions remembers your choice for each service on this device. Instats AI uses its own key. If a request fails, the app keeps the selected connection. If the service rejects a key, replace it in **Sources and APIs**. If the balance or spending limit is exhausted, check the provider account. If the service sets a temporary rate limit, **Test connection** shows how long to wait when the service supplies a delay. It does not retry automatically.
+
 ### Use ChatGPT through Codex CLI
 
 Open **AI** and choose a model under **ChatGPT**. If prompted, install Codex CLI and sign in. When you reopen an older chat, check **AI** to see which model will answer your next question.
 
-An OpenAI API key saved by an earlier version stays in your system credential store. To delete it, choose **Account → OpenAI API key… → Remove**. This leaves your Codex sign-in unchanged.
+If **Account** lists an older OpenAI API key, it is separate from **AI services**. Removing it leaves your new key and Codex sign-in unchanged.
 
 ### Use your Instats API key
 
-Under **Your keys (optional)**, choose **Add key** beside **Instats AI**. **Manage keys on instats.ai** opens the page where you can get one. Paste the key and choose **Save**. When **Key saved** appears, open **AI** and choose **Instats Model 7** under **Instats AI**.
+In **Sources and APIs → Your keys (optional)**, choose **Add key** beside **Instats AI**. **Manage keys on instats.ai** opens the page where you can get one. Paste the key and choose **Save**. When **Key saved** appears, open **AI** and choose **Instats Model 7** under **Instats AI**.
 
 Choose **Account → Instats AI usage & billing** to open your usage page on instats.ai.
 
 ### Continue with partial results
 
-**Cancel** stops the search and keeps the pages already read. Open **Details → Sources** to see what each source returned and what it missed. A source that reached its limit may have more matches. Raise **Records per source** or narrow the search. In **Grants**, choose **Search again** after a stop or lost connection. For a failed source, **Try again** in **Details** reruns the whole search.
+**Cancel** stops the search and keeps the pages already read. Open **Details → Sources** to see what each source returned, how many matching awards were not read (or that the remaining count is unknown when a source gives no total), and why. If you set a cap in **Records per source**, clear or raise it; if a source reached its own limit or quota, narrow the search or add a key where offered. In **Grants**, choose **Search again** after a stop or lost connection. For a failed source, **Try again** in **Details** reruns the whole search.
 
 ## Grants
 
@@ -106,10 +116,12 @@ Use **Grants** to find awards that match your question and check the evidence fo
 
 ### Narrow and read awards
 
-1. Open **Filters** to narrow the list by funder, organization or year. Choose **Clear all** to remove the filters. Use **Sort** to change the order and **Show abstracts** to scan projects. Expand a project with earlier years to see its annual records.
+If Conceptions cannot keep evidence for every grant, **Details** shows how many remain available for follow-up questions. The results list still includes those grants. Narrow the search and run it again to focus on the awards you need.
+
+1. Open **Filters** to narrow the list by funder, organization or year. Choose **Clear all** to remove the filters. Use **Sort** to change the order (marked provisional while sources are still loading, then updated automatically across all retrieved grants) and **Show abstracts** to scan projects. Expand a project with earlier years to see its annual records.
 2. Open a title for investigators, funding and dates. **Why this result** explains the match. Check the text yourself if the source returned an award marked **Not confirmed by the search terms**.
 3. Open **Sources** to compare records of the same award. For the original field, open its source tag and choose **Raw source data**.
-4. Choose **More**, then **Summarize**. The summary appears above the award facts and links to supporting passages. Use **Find similar grants** to look for related work.
+4. Choose **More**, then **Summarize**. If the grant is still a preview, the summary waits for the source to finish. Stopping the search cancels a waiting summary. The summary appears above the award facts and links to supporting passages. Use **Find similar grants** to look for related work.
 
 ### Check exclusions and other returned records
 
@@ -119,20 +131,22 @@ Open **Details → Excluded awards** and choose **Show excluded awards** or **Sh
 
 Check rows or choose **Select** in an open record. **Select all** checks the records shown. Your selection follows you across tabs and searches, even when filters hide a record.
 
+If you check a grant while its source is still loading, Chat or Intelligence may ask you to wait. Your question stays in the box. Send it again when the grants are ready.
+
 Open the selected count and choose **Remove** beside a record to leave the others checked. **Clear** on the selection bar clears the selection across all tabs. Choose **Undo** to restore the selection.
 
-Choose **Ask Intelligence** for a question or **Actions** for analysis or sharing. To save grants and papers together, choose **Save selected → JSON with sources**.
+Choose **Ask Intelligence** for a question or **Actions** for analysis or sharing. To save grants and papers together, choose **Save selected → JSON with sources**. For a report on the checked grants and publications, choose **Save selected → Save report**, check the counts and choose **Open**.
 
 ### Compare selected records and result sets
 
 If grants and papers are checked together, **Compare** is hidden. Open the selected count and remove the records of one kind. Choose **Compare** to see your ticked records or result sets side by side. Each figure opens the records behind it.
 
 - Tick two to five records of one kind. **Records** lines up their fields. **Together** shows what they share. Matching investigator names alone don't establish identity. Choose **Open record** to read a column's source.
-- For **Sets**, tick six or more records of one kind from two to five searches, up to 2,000 records. Each column shows the selected records by year. Grant sets also show organizations, schemes and primary fields.
+- For **Sets**, tick six or more records of one kind from two to five searches. Each column shows the selected records by year. Grant sets also show organizations, schemes and primary fields.
 
 ## Funders and funding reports
 
-Use **Funders** after a grant search to see who funded the work and how much they awarded.
+Use **Funders** after a grant search to see who funded the work and how much they awarded. When you limit the table to checked grants or one funder, Chat, Intelligence and connected assistants count that set. To count all matching grants again, return to **Grants** and ask for a new count. Your search filters and checks stay in place.
 
 If you start **Assess applied vs basic with AI**, choose **Cancel assessment** to stop. Focus returns to the assessment button so you can try again.
 
@@ -141,7 +155,7 @@ If you start **Assess applied vs basic with AI**, choose **Cancel assessment** t
 1. Check the grant count above the table. To limit the table to your checks, tick **Only the selected grant** or the option showing your selected count.
 2. Select an **Awards** count to open the grants counted in that row. Point to a shortened amount for the full figure. Open its numbered definition in **Details** before comparing totals.
 3. Choose **Group by parent** to combine related funders and see **Distinct projects**. Clear **Group by parent** for funding amounts.
-4. Choose **Save → CSV for spreadsheets** for the figures and contributing awards, or **Find open calls** to see current opportunities.
+4. Choose **Save → CSV for spreadsheets** for the figures and contributing awards, or **Find open calls** to see current opportunities. From a completed grant search, this matches calls to the funders of all grants in the filtered table.
 
 ### Prepare a funder brief or comparison
 
@@ -149,11 +163,13 @@ Select a funder's name. Edit **Title**. Under **Years**, enter the range and cho
 
 Under **Save**, choose **HTML** or **Markdown** to read, **CSV tables (.zip)** for spreadsheets or **Report bundle (.json)** to reuse the evidence. For a PDF, choose **Save as PDF…** and save from the print dialog. Use **Open saved report…** to reopen a bundle and **Rerender saved inputs** to recreate the report from those records.
 
+If a funder report does not fit in memory, choose a shorter range under **Years** or select fewer grants and try again. Save the report bundle to keep a copy after the session ends.
+
 ### Researcher reports
 
 After a grant search, open **Researchers**. Check people and choose **Save report**. Open **report.html** in the saved folder to see awards by year and funding by person and funder. A shared award counts once in the overall total and once for each selected researcher it lists.
 
-For a checked summary, choose a service under **AI** before starting. Under **What they study**, follow the links to the grants supporting each statement. If you also checked papers or grants, specify “Report on the selected researchers” in **Chat** or **Intelligence**.
+For a checked summary, choose a service under **AI** before starting. Under **What they study**, follow the links to the grants supporting each statement. When a connected assistant requests a researcher report, **Allow** sends the material to the named service for that report. **Not now** keeps the awards and charts without drafting a summary. **Stop** cancels the request. If you also checked papers or grants, specify “Report on the selected researchers” in **Chat** or **Intelligence**.
 
 ### Institution chart reports
 
@@ -220,8 +236,10 @@ Use **Outputs** to find research products and trace their links to funding and o
 
 1. Choose the types you want in **Searching for**, run the search and open **Outputs**. Choose an output type to see its records.
 2. For **Publications**, enter plain search words. Quotes and Boolean operators such as AND and OR are ignored. Open **Refine results** to narrow by year, type, venue or access.
-3. Under **More search options**, choose **Add field** for **Author**, **Affiliation** or **Subject**. For a subject, enter an OpenAlex field or subfield. Choose **Apply options** and resolve any ambiguous matches.
-4. Choose **Sort by** to order the list by relevance, citations or age. Use **Show abstracts** to scan papers and load more rows before [saving the list](#saved-files).
+3. Under **More search options**, choose **Add field** for **Author**, **Affiliation** or **Subject**. For a subject, enter an OpenAlex field or subfield. Choose **Apply options**. For abbreviated or ambiguous affiliations, check the country and OpenAlex ID before choosing an institution. **Cancel** keeps the previous results.
+4. Choose **Sort by** to order publications by relevance, citations or date. When all sources confirm the list is complete, changing the order uses the records already loaded. An incomplete list or a missing relevance order may require another source request. Use **Show abstracts** to scan papers before [saving the list](#saved-files).
+
+When you join many values with **OR**, Conceptions can split the search into several OpenAlex requests. A paper that matches more than one request appears once. If the results overlap, you may see a range for the total until the last page arrives. If a source stops early, check the coverage before comparing totals.
 
 If you choose **CORDIS related articles** in **Sources and APIs**, look below the publication list for background articles about EU projects. They have no confirmed link to the grants. The publication total and export cover the publication list. You can select the articles separately.
 
@@ -231,13 +249,13 @@ If Semantic Scholar keeps limiting requests, you can still use the papers return
 
 ### Read the evidence for a link
 
-Open **Show evidence** on a dataset, trial or policy document to check the source and match. For a dataset, look for other versions and open a linked award number to see the grant. Open a trial registration for the study type and the role of linked papers. Policy results can include clinical guidelines.
+Open **Show evidence** on a dataset, trial or policy document to check the source and match. For a dataset, look for other versions and open a linked award number to see the grant. Open a trial registration for the study type and the role of linked papers. Policy results can include clinical guidelines. Check one or more trials and ask Chat or Intelligence about them to get each registry link and whether its results section is empty. A registration alone doesn't show an effect.
 
 On a paper with a verified PubMed identifier, choose **More actions → Linked outputs (trials, data, guidelines)**. From **Linked outputs** on a grant or paper, **Ask about these** adds the linked records to your selection and opens **Intelligence**.
 
 ### Find a paper by DOI and follow references
 
-Select **Publications**, enter a DOI, DOI link or title and choose **Search**. For a paper indexed by OpenAlex, choose **More actions → Follow citations**. Open a title in **References**, **Cited by** or **Related works**. Use the citation trail to return to an earlier paper.
+Select **Publications**, enter a DOI, DOI link or title and choose **Search**. For a paper indexed by OpenAlex, choose **More actions → Follow citations**. Open a title in **References**, **Cited by** or **Related works**. Use the citation trail to return to an earlier paper. The paper shows each author's institutions beside their name, as OpenAlex records them.
 
 Under **Citations by year**, choose **Show data table** to read the reported values. A missing year has no reported value.
 
@@ -249,9 +267,9 @@ Choose **Publication notices** to check a DOI for corrections, retractions, expr
 
 ### Check prior work and trace topic trends
 
-Check up to 100 grants and papers. Choose **Actions → Scope prior work**, enter both years and type one phrase per line under **Literal phrases**. Choose **Check selected evidence**. Open the matching records or choose **Save evidence JSON** for a copy.
+Check the grants and papers you selected. Choose **Actions → Scope prior work**, enter both years and type one phrase per line under **Literal phrases**. Choose **Check selected evidence**. Open the matching records or choose **Save evidence JSON** for a copy.
 
-For indexed publications, choose **Actions → Topic trends**, set the publication years and choose **Show topic trends**. You'll see topic counts by year. Open **Details** to see which works were included. Use **Analyze selection** to group the papers by year, type or topic.
+For indexed publications, choose **Actions → Topic trends**, set the publication years and choose **Show topic trends**. You'll see topic counts by year. Open **Details** to see which works were included. Use **Analyze selection** to group the papers by year, type or topic. Check how many selected works OpenAlex returned. If some could not be read, the coverage details list them separately from works OpenAlex could not identify. Your selection stays checked so you can try again.
 
 ### Group records by goal or field
 
@@ -275,17 +293,22 @@ A record can belong to several groups. Check how many selected records had no la
 
 ### Compare creative outputs
 
-Choose **Creative outputs** under **Searching for** or in **Outputs** to compare a school register with repository records. Classifications use source labels and published mappings only. A title match alone doesn't confirm a work.
+Choose **Creative outputs** under **Searching for** or in **Outputs** to compare a university school or department register of creative works with repository records. Classifications use source labels and published mappings only. A title match alone doesn't confirm a work.
 
 1. Choose **Import school records**. Select **Institution** and enter a **Register key** you can reuse. Under **School register**, supply a workbook with Works, Contributions, Events and Evidence sheets or four CSV files with those names.
 2. Choose **Preview import**. Correct errors in the files, review the changes and choose **Accept import**. Omitting a row on a later import leaves it in the register.
 3. Choose a **Repository** and select **Find repository records**. Check **Records found**. Use **Retry** to resume an unfinished read.
-4. Open **Classifications**. Under **Scope**, choose **Current results** or **Selected records**. Set **Chart by** to **School**, for example, and choose a **Year basis**. Use **Filter works** and **Apply filters**. Open a count for source fields, then choose **Back to counts**.
+4. Open **Classifications**. Under **Scope**, choose **Current results** or **Selected records**. Set **Chart by** to **School**, for example, and choose a **Year basis**. Choose **Event start** for performances. The other choices are **Issued**, **Created** and **First online**. Deposit dates are unavailable. Use **Filter works** and **Apply filters**. Open a count for source fields, then choose **Back to counts**.
 5. Where offered, choose **Draft research statement** and check the references. **Save report** saves the chart and evidence to your Desktop in the Mac app or to your downloads in a browser. If the Mac app can't write to the Desktop, check the Conceptions reports folder. Open the HTML copy to read it, or choose **Open saved report** and select the JSON copy.
 
-To include a research statement, use a unique Evidence row for the work. Set `kind` to `research_statement`, `target_kind` to `work`, and `target_id` and `scope` to the work ID. Supply the source and citation. Put the exact public account in `outcome`, with `rights` set to `CC0` or `CC0 1.0` and `rights_scope` to `metadata`. To withdraw it, clear `outcome` on that row and reimport.
+| Sheet | Required columns | Optional columns |
+| --- | --- | --- |
+| **Works** | `work_id`, `title`, `kind` (`work`, `documentation`, `collection` or `unknown`) | `version_id`, `parent_version_id`, `version_label`, `research_status`, `output_type`, `ntro_category`, `subtype`, `created`, `issued`, `version_issued`, `field_scheme`, `field_edition`, `field_codes`, `repository`, `repository_id`, `doi`, `version_doi`, `publisher_doi`, `handle`, `source_url`, `rights` |
+| **Contributions** | `contribution_id`, `target_kind` (`work`, `version` or `event`), `target_id`, and `person_id`, `person_name` or `orcid` | `role`, `institution_id`, `school_id` and `school_name` (together), `at_date`, `joint` (`yes` or `no`), `counting_rule` |
+| **Events** | `event_id`, `work_id`, `kind` (`performance`, `exhibition`, `screening` or `other`), `level` (`run` or `occurrence`) | `version_id`, `run_id`, `name`, `start`, `end`, `location`, `venue_id`, `venue_name`, `city`, `country_code`, `performance_count`, `evidence_url` |
+| **Evidence** | `evidence_id`, `target_kind` (`work`, `version`, `event` or `contribution`), `target_id`, `kind`, `source` | `source_url`, `date`, `rights`, `rights_scope`, `citation`, `independence` (`yes` or `no`), `value`, `unit`, `scope`, `outcome` |
 
-For a commission, enter the decision in `outcome`, such as `accepted` or `declined`. A citation alone leaves the decision unknown.
+To include a research statement, add one **Evidence** row for the work with `kind` set to `research_statement`, `target_kind` to `work`, `target_id` and `scope` to the `work_id`, `source` and `citation` filled in, `rights` set to `CC0` or `CC0 1.0`, `rights_scope` to `metadata`, and the public statement in `outcome`. Clear `outcome` on that row and reimport to withdraw it. For a `commission` row on a work, record the decision (such as `accepted` or `declined`) in `outcome`; a `citation` alone leaves the decision unknown.
 
 ### Compare places to publish or deposit work
 
@@ -305,13 +328,23 @@ Use **Researchers** to identify people working on a topic and compare their work
 
 Under **Ask who works on a topic at an institution**, enter a question such as “Who at my university works on bushfires?” Choose **Review question**. Check **Topic** and enter the university under **Institution (optional)**, or leave it blank to search across institutions. Choose **Search for people**.
 
-**People visible in these records** separates grant investigators from publication authors. Open a linked award or paper to check the evidence. An affiliation on a paper applies to that work. A grant may name several organizations without linking each person to one.
+**People visible in these records** separates grant investigators from publication authors. Open a linked award or paper to check the evidence. An affiliation on a paper applies to that work. A grant may name several organizations without linking each person to one. When you refine a topic from this view in Chat or through a connected assistant, the current country and institution filters stay in place. Choose **All countries** or **All institutions** to widen the search. If opening a name would also show work outside the filter, check the evidence in **Researchers**.
+
+A researcher profile checks supported award references from the publications it has read. If you stop during the lookup, the partial profile shows the awards already returned. An award acknowledged in a paper does not establish that its author was an investigator.
+
+When you select researchers from grants, Conceptions checks their names against every retained award in the rows you select. If the evidence could refer to different people, filter the results to one grant and select again.
 
 ### Identify a person and read their profile
 
 After a grant search, choose a name under **People in these grants**. Check a person to ask about the grants in that row. If the app leaves a row unchecked because the awards may name different people, open **Grants → Filter by text** and enter one award ID. Return to **Researchers** and check the person on that award. When authors share a name, choose **This is the person** beside the matching author.
 
-To look up someone else, choose **Find a researcher**. Enter their full name and, if known, institution, then choose **Find researcher**. With an **ORCID iD**, choose **Open profile** instead.
+To look up someone else, choose **Find a researcher**. Enter a name and, if known, an institution. Try `j lee` and `monash`, choose **Find researcher**, then confirm **Monash University · AU**. Check the affiliation years, name variants and topics under **Possible matches**. An indexed work count describes OpenAlex coverage. A suggested ORCID iD still needs checking. Choose **This is the person** even when there is one match. If unsure, choose **None of these**, refine the name or **Search all institutions**. If several bylines share an ORCID iD, check the title and year of each paper. Choose **Open profile** to open the shared profile. The app checks the author position in publisher records. A title on the public ORCID record alone does not establish authorship. In a checked OpenAlex profile, **Export checked publications** downloads a CSV of the publications in the selected years.
+
+If two bylines with different ORCID iDs match the same grant by name and institution, look under **Possible matches, not counted**. The profile leaves ambiguous awards out of the count and keeps awards verified by ORCID iD.
+
+The profile checks each publication against its author list. For an OpenAlex author without an iD, confirm an institution first. It must appear beside that author on the work. Expand **Attributed by OpenAlex, left out** for exclusions. Unread records are counted separately. **Choose someone else** returns to the cards without another search.
+
+**Stop** keeps the matches already received. On a broad search, **Load next 100** requests another page. When a source fails, check which other sources answered and try **Find researcher** again. If the allowance is low, narrow your search or retry after it resets.
 
 Set **Start year** and **End year**, then choose **Update years**. Check the listed grants separately from awards acknowledged in publications and possible matches. A matching name alone doesn't tie a grant to a publication author.
 
@@ -340,10 +373,12 @@ Add two to five identified researchers. Set years covered by their profiles and 
 Add two to five institutions. Choose **Grouping** before **Run comparison**. To switch groups afterward, choose **Change** and run the comparison again.
 
 - Choose **Sustainable Development Goals** to compare publication counts and shares by year. Select a goal under **Goal** for its annual charts. Open a count to see the papers. To restrict the papers to health research, choose **Medical and health sciences (FORD 3)** under **Research field**.
-- Choose **Publication overview** to compare publications by year, type and primary field alongside citation and collaboration figures. **Together** shows shared papers and the top fields both institutions have. Check **Include registered units** before running the comparison. Under **Units**, compare **Direct works**, **Combined works** and **Additional works** to see what affiliated institutes add.
-- In **Publication overview**, choose **Show inferred units** to check affiliations for the economics departments at the University of Melbourne and Monash University. Open a count and a paper to check the byline.
+- Choose **Publication overview** to compare publications by year, type and primary field alongside citation and collaboration figures. **Together** shows shared papers and the top fields both institutions have. A paper listing a university and its hospital counts toward the university’s direct total. A paper listing only the hospital does not. To see the broader total, check **Include registered units** before running the comparison. Under **Units**, compare **Direct works**, **Combined works** and **Additional works** to see what affiliated institutes add.
+- In **Publication overview**, choose **Show inferred units** to check departmental affiliations. The dated list covers the Department of Economics at Monash University for 2024. Set both years to 2024. Other dates or institutions show **No unit list for these years**. Open a count and a paper to check the byline.
 
 If OpenAlex stops after the first page, [add your own key](#add-your-own-source-keys) or choose **Change** and narrow the years. Check coverage in **Details** before using annual figures.
+
+To step away from a comparison, choose **Minimize**, then **Restore comparison** to bring it back. After **Close**, choose **Open comparison** under the Chat or Intelligence reply that ran it. Both reopen the same figures, years and records without searching again. To check what a publication comparison covers, ask Chat or Intelligence which years and institutions it uses.
 
 ### Save an institution comparison brief
 
@@ -354,7 +389,7 @@ To compare ARC funding and publications without AI, clear ARC field and scheme f
 3. Choose **Compare publications for these criteria**. If you started with an Australian publication comparison, choose **Compare on ARC funding** instead. If you grouped by goal, first choose **Change**, switch **Grouping** to **Publication overview** and run the comparison again.
 4. Check that the institutions, topic words and years match. Choose **Save report** for [charts and supporting records](#institution-chart-reports).
 
-A shared paper or grant counts once in the headline and once under each institution it belongs to. Check gaps and hatched years for incomplete coverage.
+A shared paper or grant counts once in the headline and once under each institution it belongs to. Check gaps and hatched years for incomplete coverage. ARC shares use all matching awards as the denominator. Calculating a success rate requires application counts.
 
 ### Compare university units
 
@@ -375,7 +410,7 @@ Choose **Show passages** to read the highlighted abstract sentences. Only report
 
 ### Compare institutions against a mission
 
-Check relevant publications in **Outputs** and choose **Actions → Compare institutions against a mission**. Include at least one OpenAlex publication. Enter an **OpenAlex institution ID** and choose **Confirm institution** for each institution you need, up to five.
+Check relevant publications in **Outputs** and choose **Actions → Compare institutions against a mission**. Include at least one OpenAlex publication. Enter an **OpenAlex institution ID** and choose **Confirm institution** for each institution you need.
 
 Enter both years and the **Mission**. Add **Literal phrases (optional)**, one per line. If you leave them blank, the app looks for the entire mission as one phrase. Choose **Compare institutions**. **Details** shows which records contributed.
 
@@ -387,7 +422,7 @@ Open the works beside a candidate to check their expertise. **Conflict indicator
 
 ## Analytics
 
-**Analytics** charts the grants with verified research purpose, after any filters.
+**Analytics** charts the grants with verified research purpose, after any filters. An ARC comparison can count fewer awards than the **Grants** list. The comparison reply explains any exclusions. An award that changed administering institution can appear under both names but counts once in the combined total.
 
 ### Chart a set of awards
 
@@ -397,12 +432,14 @@ Open **Overview** after a grant search. Switch between **Chart** and **Table** i
 | --- | --- |
 | **Timeline** | Choose a start year to list its grants. Awards without a year are left out. |
 | **Funders by topic** | Choose a cell to open the grants for one funder and term. A project may have several yearly records. **Group by parent** combines related funders. |
-| **Investigators** | Compare grant counts and primary organizations. Switch to **Table** to sort by reported funding. |
+| **Investigators** | See the organization named most often on each investigator’s grants. Choose **By funding** to sort the chart or **Table** to see the reported amounts. |
 | **Geography** | Choose a country for funded organizations there. Check **Partner organizations** separately. |
-| **Themes** | Open a group of grants that share wording. |
-| **Compare searches** | After two live grant searches, compare up to four unfiltered searches from this session. Select a count to see shared or unique grants. |
+| **Themes** | Open a group of grants that share wording. Choose **Table** to see the terms for each theme. |
+| **Compare searches** | After two live grant searches, compare every live grant search kept in this session using its unfiltered results. Select a count to see shared or unique grants. |
 
-Under **Top funders**, choose **Group funder evidence**, then **Ask about these funders** to question the groups. **Compare** is not offered for funder groups. To compare their awards, clear the groups and check the grants instead.
+For a long list in **Themes** or **Investigator links**, use the button below the list to show more rows. Open a row to see its grants. If the investigator links exceed available memory, narrow the grant filters and try again.
+
+Under **Top funders**, choose **Group funder evidence**, then **Ask about these funders** to question the groups. Conceptions reads large groups in batches. Open **Details** to see how many awards it read from each group, including after you choose **Stop**. **Compare** is not offered for funder groups. To compare their awards, clear the groups and check the grants instead.
 
 ### Read amounts and periods separately
 
@@ -420,9 +457,9 @@ Open **Overview → Details** to check publication links separately from grant c
 
 ### Inspect an investigator network
 
-In **Investigator links**, select **Map** beside **Chart** and **Table** to explore who appears together on the matching grants. Use **Find an investigator** and select a link to see its awards. Open **Source evidence** to check the fields and official links.
+In **Investigator links**, open **Search coverage and counts** to see which awards were left out and why. If there was too little memory to include all the awards, narrow **Award filters** and choose **Calculate links** again. Select **Map** beside **Chart** and **Table** to see who appears together on NIH and UKRI awards. Use **Find an investigator** and select a link to see its awards. Open **Source evidence** to check the fields and official links.
 
-**Display filters** changes what the map shows. To change which grants count, set **Award filters** and choose **Calculate links**. For large searches, **Themes** and **Investigator links** use the first 1,000 matching grants in list order.
+**Display filters** changes what the map shows. To change which grants count, set **Award filters** and choose **Calculate links**. **Themes** and **Investigator links** use all loaded grants that match the current filters.
 
 ## Metrics
 
@@ -430,7 +467,9 @@ Use **Metrics** to compare publications and the people, institutions and funders
 
 ### Compare research metrics
 
-Open **Metrics** after a grant or publication search or from a researcher's records. To measure just a few papers, check them in **Outputs** first. Grants and researchers can stay checked. Choose a table at the top.
+Open **Metrics** after a grant or publication search or from a researcher's records. To measure just a few papers, check them in **Outputs** first. Grants and researchers can stay checked. Ask for the metrics of your checked papers to measure just those publications. A paper checked in both **Outputs** and **Metrics** counts once. Choose a table at the top.
+
+Metrics includes all eligible records in the current scope. When you ask an assistant to calculate Metrics for checked papers, the calculation includes every eligible paper you checked. While field comparisons load, **Publications** can show the first 25 titles with their years and citation counts. The full table replaces this preview when the calculation finishes. Choose **Stop** to keep partial results.
 
 | Table | What to compare |
 | --- | --- |
@@ -444,6 +483,8 @@ Open **Metrics** after a grant or publication search or from a researcher's reco
 **Stop** keeps completed results marked partial. Leaving **Metrics** also stops the calculation. Choose **Retry failed lookups** to recalculate.
 
 ### Working with the Metrics table
+
+If you open **Chat** while Metrics is loading, you can leave it open. Once the publications are available, ask about the table or check specific papers to narrow the question.
 
 Select a column heading to sort. Open a row to see its papers. Choose **Charts** for trends across three or more publication years. **Back to table** restores the table. **Save → Metrics CSV** keeps the current order and totals. The researcher, institution and journal tables show up to 50 groups by publication count.
 
@@ -463,7 +504,7 @@ For a breakdown across searches, ask “Make a report of my selected records by 
 
 Open **Details → Cohort** to see which papers came from the search terms, award links or both. An award number uses linked papers only. The last row counts distinct works even when a paper appears in several rows.
 
-**Details** gives the calculation and coverage. Check the number of papers contributing to **Mean FWCI**. Partial author lists can leave people, institutions or countries out of the figures. Answers in **Intelligence** say how many papers had no comparison because citation reference data was missing. Their source citation counts still appear.
+**Details** shows how many papers have citation counts and how many contribute to **Mean FWCI**. A paper can have a citation count without enough reference data to calculate its FWCI. A measured zero counts toward the mean. Missing values do not. If no papers could be read because publication links were incomplete, the table and CSV leave citation totals unavailable. Partial author lists can leave people, institutions or countries out of the figures. When you ask for publication metrics, **Chat** and **Intelligence** tell you how many papers contributed to the mean and how many lacked a reference group. You can still see their citation counts when the source supplies them.
 
 ### Choose a method and show the working
 
@@ -478,6 +519,8 @@ To hide the column, select **Choose an indicator** under **Saved indicators**. T
 ## Intelligence and Chat
 
 Use **Chat** to work with the current view or **Intelligence** to ask about a set of records you choose.
+
+For a count across the whole search, ask **Chat**, **Intelligence** or a connected assistant to count all matching results. For example, “Count all matching grants by funder.” A count can include later pages even when the list shows only the first few rows.
 
 ### Ask Conceptions to search, narrow, select or save
 
@@ -499,15 +542,17 @@ For a comparison already set up in the window, close the dialog and refer to wha
 
 ### Keep a search before replacing it
 
-When asked to replace a search, choose **Keep this search** to stay with your work or **Go ahead** to replace it without saving. When offered, **Save first** keeps the settings in **My searches** before starting the new search. If saving fails, choose **Try saving again** or **Keep this search**.
+When asked to replace a search, choose **Keep this search** to stay with your work or **Go ahead** to replace it without saving. On the start screen, **Earlier searches** lists up to 12 recent searches. Quitting clears this list. When offered, **Save first** keeps the settings in **My searches** before starting the new search. If saving fails, choose **Try saving again** or **Keep this search**.
 
 ### Select the evidence you want to ask about
 
 Check records and choose **Ask Intelligence**. Review **Selected** and remove anything outside your question. With an empty selection, **Add top 10 grants** uses the current filters and sort order.
 
-**Chat** uses checked records first. With none checked, it uses the open list, profile, chart or table. For funding calls, check the calls you want to discuss. For **Themes**, **Investigator links** or **Compare searches**, select the grants first.
+When you start a new **Chat**, checked records take priority. With none checked, a question about what’s shown uses the active tab. Choose **Show more** or expand earlier years to include rows that are still hidden. In **Analytics**, open a chart group to ask about the grants it lists. The chart totals still cover all matching records. For funding calls, check the calls you want to discuss. For **Themes**, **Investigator links** or **Compare searches**, select the grants first.
 
-Questions can use up to 500 evidence records across tabs. A paper and its metrics count as two. They appear together under **Publications with metrics**. Remove entries from the selection if you reach the limit.
+Conceptions checks available memory when it opens. Searches share that space for the records they keep as evidence. If a question needs the full results and some live records are unavailable, wait for the search to finish and ask again.
+
+Check records across tabs to ask about them together. A paper and its metrics appear together under **Publications with metrics**. Chat, Intelligence and a connected assistant read every checked record, in parts that fit the model, so a large selection can take several model calls. To narrow the question, remove records from the selection before asking.
 
 ### Read a checked answer and ask a follow-up
 
@@ -525,11 +570,11 @@ Open a numbered citation to check its source. Use **Checked against the records*
 
 After a reload or restart, open **Saved chats** in either pane and choose a title. Reopening saved steps from a search or comparison leaves your current results and selection in place. Check them before asking a follow-up. In **Intelligence**, if you see **Saved chat records**, ask about those records or choose **Use current selection**.
 
-Switching services under **AI** keeps the conversation. If you continue it, the new service may receive recent questions and replies from the previous service, along with relevant records. To leave earlier messages out, choose **New chat** in **Chat** before you send. In **Saved chats**, choose **Rename**, edit the title and choose **Save**, or choose **Delete → Delete permanently** to remove a conversation.
+To switch to or from an API key, choose **New chat**. To continue a chat started with a key, keep its connection, model and thinking level. When you switch between command-line services and continue a chat, the new service may receive recent messages and relevant records. Choose **New chat** to leave earlier messages out. In **Saved chats**, choose **Rename**, edit the title and choose **Save**, or choose **Delete → Delete permanently** to remove a conversation.
 
 ### Wait, stop and try again
 
-Watch the progress beside the question. Choose **Stop** to end the request and keep earlier replies and completed checked parts. If a request fails before it runs, you can change models under **AI**. Choose **Retry** in **Chat** or **Try again** in **Intelligence**. In **Chat**, you can also edit the restored message and choose **Send**.
+Watch the progress beside the question. Choose **Stop** to end the request and keep earlier replies and completed checked parts. In **Chat**, choose **Retry**, or edit the restored message and choose **Send**. In **Intelligence**, use **Try again** with the original question, selection, model and effort. If you stopped while the app was reading papers or preparing a selection report, **Try again** can restart it once the stop is confirmed. If a report was already saved, this recovers the saved report. After editing the question or changing models, choose **Ask** to start a new request. A new request can save a second copy.
 
 If the original records are unavailable, choose **Refresh and ask**. Review what came back before choosing **Ask about the rest**.
 
@@ -549,10 +594,15 @@ Keep the report folder together so its Markdown copy can display the charts. Ope
 | Loaded publications | In **Outputs → Save**, choose **Publications CSV**, **RIS for reference managers** or **BibTeX**. **Save all outputs (CSV)** includes other types. |
 | Selected papers | Choose **Save selected → RIS, BibTeX or CSV for publications**, set **Format** and choose **Prepare file**. Check the coverage and download the file. |
 | Checked records from several searches | Choose **Save selected → JSON with sources**. For grants from one available search, you can also choose **JSON for grants**. |
+| A report on checked grants and publications | Choose **Save selected → Save report**. Choose **Open**. Under **Selected records**, grants with an unverified research purpose are marked **Excluded from grant figures**. |
+
+For selected publications, the **Export summary** row at the end of the CSV gives the selected and resolved counts. If OpenAlex needed several requests, each paper links to the request that returned it. In RIS and BibTeX files, the first record lists any unresolved IDs. If memory ran short, the note tells you how many IDs at the end of the list were left out for that reason.
 
 ## Save and share your work
 
 Save a search to run it again, or keep individual records for a reading list.
+
+If tab storage fills up, you can keep working with your selection in the open tab. The notice tells you how many records the tab can restore after a reload. If it restores records with fields missing, refresh the selection before saving or exporting.
 
 ### Keep searches you will run again
 
@@ -570,7 +620,7 @@ Saving a search with results can set the baseline for comparison. Without a base
 
 The count shows first appearances. **Updated** marks changed records and **Returned** marks those back after an absence. Choose **Filters → Show only new grants** for awards or **Show only new** for calls and outputs. In publications, **Show all results** brings earlier matches back.
 
-Choose **Stop** to interrupt a check. A partial check can update the baseline with the records found. If no sources respond, the previous baseline stays in place. For a failed or incomplete check, choose **Try again** on the saved check when offered. If a publication search has expired, choose **Search again**. If you edited the query, return to **My searches** to check the saved version.
+Choose **Stop** to interrupt a check. A partial check can update the baseline with the records found. For grants, the check shows counts by source. If a source gives no total, the number left to read is unknown. If no sources respond, the previous baseline stays in place. For a failed or incomplete check, choose **Try again** on the saved check when offered. If a publication search has expired, choose **Search again**. If you edited the query, return to **My searches** to check the saved version.
 
 If a setting is unavailable, **Run with available settings** starts a separate search and leaves the saved check intact.
 
@@ -598,7 +648,7 @@ Use **Turn off connection** in **Compare studies** to end access. Reconnect if y
 
 Ask it to compare Melbourne and Monash on ARC grants by year, then open a year count to read its grants. Or ask it to find funding calls. **Next** offers questions about the result.
 
-For a checked answer, select grants or papers of one kind. Ask your assistant about them. Read the question in **Intelligence** and choose **Allow** to send it and the evidence to the service selected under **AI**. Choose **Not now** to revise the question. For mixed records or papers with metrics, ask directly in **Chat** or **Intelligence**.
+For a checked answer, select grants or papers of one kind. Ask your assistant about them. Read the question in **Intelligence** and choose **Allow** to send it and the evidence to the service selected under **AI**. Choose **Not now** to decline without changing your checks. Any unsent text in **Intelligence** stays in the box and is left out of the request. For mixed records or papers with metrics, ask directly in **Chat** or **Intelligence**.
 
 ### Stop or undo assistant work
 
@@ -632,6 +682,8 @@ Use **Account** to manage the information Conceptions keeps on this computer.
 
 When you open the Mac app, it checks GitHub for a newer version. This check sends no search terms or records.
 
+A saved API key goes only to its service. **Test connection** sends a short example. For OpenAI and xAI, the app asks the service to store responses so it can continue the conversation.
+
 **Keyword (no AI)** sends search terms to the sources you chose. AI search planning sends the query to your chosen service. **Chat** and **Intelligence** can send the question, recent conversation, search terms and relevant evidence, including identifiers from checked groups you leave out of a report.
 
 A researcher report can send award titles, abstracts, names and chart figures for a summary. **Find funding** sends topics to call sources. The optional AI eligibility check can send quoted rules and applicant details such as career stage. Conceptions checks citizenship and permanent residence locally and leaves those details out of the AI request.
@@ -658,7 +710,7 @@ The model needs a title and an English abstract, and it checks the language of t
 
 In a publication search, the model can suggest labels only for papers with a DOI that OpenAlex confirms it does not index. A missing DOI, a failed lookup or a low score can leave a paper without a suggestion.
 
-To [check suggestions](#group-records-by-goal-or-field), open **Classifications** beside the result or selection count. Choose a scheme and compare counts with and without inferred labels. In **Grants → Details**, look for **Inferred goals and fields**. The [validation table](sources/field-classifications.md#reference-samples-for-the-local-model) combines labels across each sample. For a single label, open its count in **Classifications** and check the evidence.
+To [check suggestions](#group-records-by-goal-or-field), open **Classifications** beside the result or selection count. Choose a scheme and compare counts with and without inferred labels. In **Grants → Details**, look for **Inferred goals and fields**. The [validation table](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.7/docs/sources/field-classifications.md#reference-samples-for-the-local-model) combines labels across each sample. For a single label, open its count in **Classifications** and check the evidence.
 
 Back in **Local intelligence**, **Remove** deletes the download. Under **Classification cache**, **Clear** frees space while keeping the installation.
 

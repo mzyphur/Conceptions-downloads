@@ -2,9 +2,9 @@
 
 Conceptions uses the OECD Frascati Manual 2015 Fields of Research and Development (FORD) hierarchy (6 broad fields and 42 subfields) as the hub classification when comparing research fields across sources. The [published correspondence tables](../../backend/fields/README.md) show where each mapping comes from. Original source codes are always kept alongside mapped values.
 
-## Published tables, coverage and licences
+## Published tables, coverage and licenses
 
-| Correspondence | Pinned files | Coverage and rules | Source, credit and licence |
+| Correspondence | Pinned files | Coverage and rules | Source, credit and license |
 |---|---|---|---|
 | **ANZSRC FoR 2020 → OECD FORD 2015** | `backend/fields/ford_2015.csv`, `backend/fields/anzsrc2020_for_to_ford.csv` | 538 rows from ABS Table 1 covering 2-digit divisions, 4-digit groups (`partial` and `bold` flags kept), 6-digit inclusions and exclusions, and explanatory notes. Preserves text codes including `2.10`. Six-digit inclusions override 4-digit placements (for example `410401 → 1.6`, while `4104` at 4-digit level stays a partial candidate for `1.5` and `1.6`). Conflicting placements and labels are quarantined and left unclassified: 4-digit groups `3009`, `3214`, `3602` and 11 mis-coded or conflicting 6-digit fields (`440708`, `450101`, `450104`, `450111`, `450112`, `450115`, `450116`, `450117`, `450126`, `450303`, `451805`). Four 2020 groups absent from Table 1 (`3099`, `4299`, `4519`, `5005`) stay unmapped. | Australian Bureau of Statistics and Stats NZ (released 30 June 2020). © Commonwealth of Australia 2020; © Crown Copyright New Zealand 2020. [ABS correspondence file](https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020for_ford_correspondence.xlsx) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | **ANZSRC FoR 2020 ↔ 2008** | `backend/fields/anzsrc2020_to_2008.csv`, `backend/fields/anzsrc2008_to_2020.csv` | Separate directional tables (2,460 rows for 2020 → 2008; 2,442 distinct rows for 2008 → 2020 after deduplicating one exact repeated row, row 652 `080303 → 460404`). Preserves leading zeros and partial (`p`) flags. A 2008 group or division expands across its complete 6-digit 2008 vocabulary; multi-path or partial splits remain candidates unless every descendant path is complete and converges on one FORD code. Missing edition is never guessed from code ranges or award year. | Australian Bureau of Statistics and Stats NZ (released 24 October 2025). © Commonwealth of Australia 2025; © Crown Copyright New Zealand 2025. [ABS correspondence file](https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020_anzsrc2008_correspondences.xlsx) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -13,9 +13,9 @@ Conceptions uses the OECD Frascati Manual 2015 Fields of Research and Developmen
 
 ## Candidate mappings and limits
 
-- **Finer-scheme candidates stay outside totals.** Projecting a broad code into a finer scheme (for example `FORD 1.6` to ANZSRC FoR 2020 groups `3101`, `3103`, `3104` and related groups) always marks every result `candidate: true`, even when only one inverse row exists.
+- **Broader-to-finer mappings stay outside totals.** Projecting a broad field into a more detailed scheme (for example `FORD 1.6` to ANZSRC FoR 2020 groups `3101`, `3103` and `3104`) marks the matches as possible mappings and excludes them from group totals.
 - **No bundled ARC records.** ARC award codes are mapped at runtime from the record's own primary field and edition; no ARC dataset is bundled.
-- **Third-party licence boundaries.** UK HESA (HECoS/JACS → CAH), US NCSES/NSF directorates and NIH RCDC have no licensed award-level FORD correspondence bundled here and stay outside these tables.
+- **Third-party license boundaries.** UK HESA (HECoS/JACS → CAH), US NCSES/NSF directorates and NIH RCDC have no licensed award-level FORD correspondence bundled here and stay outside these tables.
 
 ## Local inference
 

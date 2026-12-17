@@ -1,11 +1,9 @@
-Scope of the following license text
-
-This copy accompanies material separately licensed under these terms.
-See NOTICE for the Conceptions Personal and University License.
+For ONNX Runtime, included with the Mac app.
+See LICENSE for the Conceptions Personal and University License.
 
 MIT License
 
-Copyright (c) 2026 Instats Holdings Pty Ltd and the Conceptions contributors
+Copyright (c) Microsoft Corporation
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
