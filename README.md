@@ -10,13 +10,19 @@ Core search works without AI. Personal noncommercial use and qualifying universi
 
 **[Download for Mac](#install)** · Apple silicon (M1 or later), macOS 14 or later
 
+The search for “river restoration” found 336 grants across 305 projects.
+
 <p align="center">
   <img alt="Grants results for river restoration, with funder filters and award amounts" src="docs/images/screenshot-grants.png" width="100%">
 </p>
 
+Analytics counts 110 of those grants. The other 226 remain in Grants because their research purpose could not be verified.
+
 <p align="center">
   <img alt="Analytics overview of the river restoration grants by funder and start year" src="docs/images/screenshot-analytics.png" width="100%">
 </p>
+
+With 20 grants selected, Metrics shows 100 publications on the topic and 17 additional publications linked to those grants.
 
 <p align="center">
   <img alt="Citation metrics for publications from a river restoration search" src="docs/images/screenshot-metrics.png" width="100%">
