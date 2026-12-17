@@ -10,19 +10,13 @@ Core search works without AI. Personal noncommercial use and qualifying universi
 
 **[Download for Mac](#install)** · Apple silicon (M1 or later), macOS 14 or later
 
-The search for “river restoration” found 336 grants across 305 projects.
-
 <p align="center">
   <img alt="Grants results for river restoration, with funder filters and award amounts" src="docs/images/screenshot-grants.png" width="100%">
 </p>
 
-Analytics counts 110 of those grants. The other 226 remain in Grants because their research purpose could not be verified.
-
 <p align="center">
   <img alt="Analytics overview of the river restoration grants by funder and start year" src="docs/images/screenshot-analytics.png" width="100%">
 </p>
-
-With 20 grants selected, Metrics shows 100 publications on the topic and 17 additional publications linked to those grants.
 
 <p align="center">
   <img alt="Citation metrics for publications from a river restoration search" src="docs/images/screenshot-metrics.png" width="100%">
@@ -63,7 +57,7 @@ Choose **Classifications** beside a result or selection count to group records b
 
 **Mac** (Apple silicon, M1 or later, macOS 14 or later; Intel Macs are not supported). Review the [free use terms](LICENSE) before downloading. Download [Conceptions.dmg](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions.dmg), open the disk image and drag Conceptions to Applications. Open Conceptions from Applications. Conceptions is signed and notarized. If macOS asks whether to open an app downloaded from the Internet, choose **Open**. Conceptions opens in its own window, with standard Mac menus and full screen. Press any key to skip the opening. Choose **Tour → Tour of Conceptions** for a short tour of the highlights. Open **Help → Conceptions Help** for the guide offline.
 
-Latest version: Conceptions 2.4.8, released 17 December 2026. [Release notes](https://github.com/mzyphur/Conceptions-downloads/releases/tag/v2.4.8)
+Latest version: Conceptions 2.4.9, released 17 December 2026. [Release notes](https://github.com/mzyphur/Conceptions-downloads/releases/tag/v2.4.9)
 
 ## What we stand for
 
@@ -82,7 +76,7 @@ Research intelligence shouldn't depend on what an institution can afford. Tell u
 
 Conceptions is free for personal, noncommercial use and for qualifying university teaching, academic research, grant development, research management and internal administration. Universities may deploy the app to staff, students and appointed researchers. Industry sponsorship is compatible with free university use when the university retains academic control and the right to publish, subject to the [Conceptions Personal and University License](LICENSE).
 
-Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations outside the university permission also need written permission. Optional services may cost extra.
+Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations that do not qualify under the university terms also need written permission. Optional services may cost extra.
 
 See [NOTICE](NOTICE) for trademarks and source terms, and [third-party notices](THIRD-PARTY-NOTICES.md) for the software, data, fonts and optional model.
 

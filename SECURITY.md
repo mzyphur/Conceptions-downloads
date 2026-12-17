@@ -16,7 +16,7 @@ You can use an OpenAI, Anthropic, Google Gemini, xAI, Mistral or Instats key. Sa
 
 When you ask a question, the provider you select receives the question and the evidence needed to answer it. Review your selection before sending sensitive material.
 
-- For command-line providers, Conceptions runs your signed-in command-line tool on your Mac. The tool sends requests to its model provider. Conceptions doesn't store the tool's password. Conceptions does not add an operating-system sandbox around that tool, and it still asks the tool to answer without editing files or running commands. Each call runs in a private folder with only Conceptions' own instructions, so your personal instruction files are not sent. Personal tool settings, including hooks, can still apply.
+- For command-line providers, Conceptions runs your signed-in command-line tool on your Mac. The tool sends requests to its model provider. Conceptions doesn't store the tool's password. Conceptions asks the tool to answer without editing files or running commands. Each call runs in a private folder with only Conceptions' own instructions, so your personal instruction files are not sent.
 - A multi-step request in Chat or Intelligence can search and select records in the window. To interpret the request, the chosen model can receive the current query, recent tool results, and the count and up to 25 record IDs for each checked group. This context can include groups outside a requested report. The app asks before saving a report or search or choosing a destination that you did not request at **Send**. Conceptions treats text from public records as quoted material, but it can still influence which search the assistant tries next. The reply lists each step.
 - On Mac, Chat and Intelligence can show the verified report path locally. The save confirmation sent to the model omits the path. A connected assistant that saves a selection or comparison report can receive the full path. For a **Creative outputs** report it receives only a status message.
 
@@ -30,7 +30,7 @@ To disconnect, choose **Account → Compare studies → Turn off connection**. Q
 
 ## Dictation
 
-Mac dictation uses Apple's on-device Speech framework. Conceptions checks local recognition support and requires on-device recognition, with no network recognition fallback. Audio is held transiently in memory, never saved or logged by Conceptions, and never passed to the Python server or an AI model. Only the resulting draft text can be submitted through the normal search or Send action. The app requests microphone access at first use. The legacy recognizer also requests Speech Recognition access. Denial leaves typing usable. Capture stops on editing, submission, closing or hiding the app, sleep, audio interruption or quit.
+Mac dictation uses Apple's on-device Speech framework. Conceptions checks local recognition support and requires on-device recognition, with no network recognition fallback. Audio is held transiently in memory, never saved or logged by Conceptions, and never sent to an AI model. Only the resulting draft text can be submitted through the normal search or Send action. The app requests microphone access at first use. On some macOS versions it also asks for Speech Recognition access. Denial leaves typing usable. Capture stops on editing, submission, closing or hiding the app, sleep, audio interruption or quit.
 
 On macOS 26 or later, choosing **Download** asks macOS to fetch speech files for the selected language from Apple. Listing languages and checking availability never start a download. macOS manages the files and may share or retry a request. Stop cancels the app’s request. Only installed files are used for recognition. Downloading does not activate the microphone.
 
@@ -46,7 +46,7 @@ Conceptions checks the files before moving them into use and checks them again b
 
 ## Creative register files
 
-Choose files only from a trusted school register. Preview and acceptance run on the local server. The accepted register, including original rows, stays in the app data folder. Protect it and any reports you save as you would the source files. Conceptions searches repositories using the institution you select. They do not upload the register or open linked attachments. When you reopen a saved **Creative outputs** report, Conceptions checks for changes to the saved data on your Mac. This check cannot verify who created the report.
+Choose files only from a trusted school register. Preview and acceptance happen on your Mac. The accepted register, including original rows, stays in the app data folder. Protect it and any reports you save as you would the source files. Conceptions searches repositories using the institution you select. Conceptions does not upload the register or open linked attachments. When you reopen a saved **Creative outputs** report, Conceptions checks for changes to the saved data on your Mac. This check cannot verify who created the report.
 
 ## Report a vulnerability
 

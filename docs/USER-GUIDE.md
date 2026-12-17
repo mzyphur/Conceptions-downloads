@@ -2,7 +2,7 @@
 
 ## Install the Mac app and run your first search
 
-Review the [license terms](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.8/LICENSE) before installing. This release is free for personal, noncommercial use and qualifying university work. Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations outside the university permission also need written permission. Optional services may cost extra. See **Account → About Conceptions** for the license terms.
+Review the [license terms](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.9/LICENSE) before installing. This release is free for personal, noncommercial use and qualifying university work. Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations that do not qualify under the university terms also need written permission. Optional services may cost extra. See **Account → About Conceptions** for the license terms.
 
 Find a grant on your topic and check the award at its source.
 
@@ -299,7 +299,7 @@ Choose **Creative outputs** under **Searching for** or in **Outputs** to compare
 2. Choose **Preview import**. Correct errors in the files, review the changes and choose **Accept import**. Omitting a row on a later import leaves it in the register.
 3. Choose a **Repository** and select **Find repository records**. Check **Records found**. Use **Retry** to resume an unfinished read.
 4. Open **Classifications**. Under **Scope**, choose **Current results** or **Selected records**. Set **Chart by** to **School**, for example, and choose a **Year basis**. Choose **Event start** for performances. The other choices are **Issued**, **Created** and **First online**. Deposit dates are unavailable. Use **Filter works** and **Apply filters**. Open a count for source fields, then choose **Back to counts**.
-5. Where offered, choose **Draft research statement** and check the references. **Save report** saves the chart and evidence to your Desktop in the Mac app or to your downloads in a browser. If the Mac app can't write to the Desktop, check the Conceptions reports folder. Open the HTML copy to read it, or choose **Open saved report** and select the JSON copy.
+5. Where offered, choose **Draft research statement** and check the references. **Save report** saves the chart and evidence to your Desktop. If the Mac app can't write to the Desktop, check the Conceptions reports folder. Open the HTML copy to read it, or choose **Open saved report** and select the JSON copy.
 
 | Sheet | Required columns | Optional columns |
 | --- | --- | --- |
@@ -584,7 +584,6 @@ In the Mac app, **Save report** for an institution comparison or checked researc
 
 If the folder is unavailable or unsupported, Conceptions tries its own reports folder. Check the location shown in the reply. **Chat** and **Intelligence** omit the file path from the save confirmation sent to the AI service. A connected assistant can receive the full path when it saves a selection or comparison report. During the same session, choose **Open** to read the HTML report or **Show in Finder** to locate the files.
 
-In a browser, check your downloads. If you request a report in another folder, nothing is saved. Ask again for Downloads.
 
 Keep the report folder together so its Markdown copy can display the charts. Open the HTML copy in a browser to print or make a PDF.
 
@@ -602,7 +601,7 @@ For selected publications, the **Export summary** row at the end of the CSV give
 
 Save a search to run it again, or keep individual records for a reading list.
 
-If tab storage fills up, you can keep working with your selection in the open tab. The notice tells you how many records the tab can restore after a reload. If you see **Earlier selection** after a reload, the latest selection did not fit. Open the selection bar to check which records were restored. Update the checks or choose **Clear** to start again. If the tab restores records with fields missing, refresh the selection before saving or exporting.
+If the window’s storage fills up, you can keep working with your selection. The notice tells you how many records the window can restore after a reload. If you see **Earlier selection** after a reload, the latest selection did not fit. Open the selection bar to check which records were restored. Update the checks or choose **Clear** to start again. If the window restores records with fields missing, refresh the selection before saving or exporting.
 
 ### Keep searches you will run again
 
@@ -672,7 +671,7 @@ Use **Tour** to learn the controls with an example or your own results.
 
 Choose **Tour → Tour of Conceptions** for the highlights or pick a tab tour. The tour uses results already on screen. Before your first search, choose **Run the example search** for a live search or **Type my own**. To stop the live search, choose **End tour**, then **Cancel**. Reopen the tour to use the results already received. Move with **Next** and **Back**. Press Escape to leave. In the **Researchers** tour, choose **Try the example proposal** to see matching in action.
 
-Choose **Account → Present** to enlarge the text for a shared screen. In a browser, use **Back** and **Forward** to revisit views and searches.
+Choose **Account → Present** to enlarge the text for a shared screen.
 
 ## Privacy and recovery
 
@@ -692,7 +691,7 @@ A researcher report can send award titles, abstracts, names and chart figures fo
 
 Open **Account → Profile** to save a name, institution and ORCID iD for empty fields in **Researchers** and **Find funding**. Under **Settings → Publication sources**, check source links and credits. **About Conceptions** shows the installed version. If an update is offered, choose **Download** and replace the app in **Applications**. **Why?** explains the project.
 
-Before choosing **Settings → Clear all local data**, export anything you need. It removes searches, saved results, preferences, profiles and groups from this browser. It also clears the current tab’s search, checked records and Intelligence draft. Delete conversations in **Saved chats** and manage keys separately in **Sources and APIs**. Saved keys use the system credential store.
+Before choosing **Settings → Clear all local data**, export anything you need. It removes searches, saved results, preferences, profiles and groups from this Mac. It also clears the current window’s search, checked records and Intelligence draft. Delete conversations in **Saved chats** and manage keys separately in **Sources and APIs**. Saved keys use the system credential store.
 
 If **Server offline** appears, choose **Try again** once the connection returns. If the app couldn't finish loading, choose **Reload**.
 
@@ -710,7 +709,7 @@ The model needs a title and an English abstract, and it checks the language of t
 
 In a publication search, the model can suggest labels only for papers with a DOI that OpenAlex confirms it does not index. A missing DOI, a failed lookup or a low score can leave a paper without a suggestion.
 
-To [check suggestions](#group-records-by-goal-or-field), open **Classifications** beside the result or selection count. Choose a scheme and compare counts with and without inferred labels. In **Grants → Details**, look for **Inferred goals and fields**. The [validation table](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.8/docs/sources/field-classifications.md#reference-samples-for-the-local-model) combines labels across each sample. For a single label, open its count in **Classifications** and check the evidence.
+To [check suggestions](#group-records-by-goal-or-field), open **Classifications** beside the result or selection count. Choose a scheme and compare counts with and without inferred labels. In **Grants → Details**, look for **Inferred goals and fields**. The [validation table](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.9/docs/sources/field-classifications.md#reference-samples-for-the-local-model) combines labels across each sample. For a single label, open its count in **Classifications** and check the evidence.
 
 Back in **Local intelligence**, **Remove** deletes the download. Under **Classification cache**, **Clear** frees space while keeping the installation.
 
@@ -724,7 +723,7 @@ Choose **View → Enter Full Screen**, **Zoom In**, **Zoom Out** or **Actual Siz
 
 ### Speak into a text box
 
-In a browser, type your question. In the Mac app, open **Account → Settings**. Under **Dictation language**, choose the language you'll speak, such as Spanish. If offered, choose **Download** to install speech files.
+Open **Account → Settings**. Under **Dictation language**, choose the language you'll speak, such as Spanish. If offered, choose **Download** to install speech files.
 
 Choose the microphone (**Start dictation**) in a search, proposal, **Chat** or **Intelligence** box and allow microphone and speech recognition access when asked. Speech recognition runs on your Mac. Choose **Stop dictation** and correct the draft before submitting. If access is blocked, use **Open System Settings** when offered or continue typing.
 

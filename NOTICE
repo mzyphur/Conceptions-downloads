@@ -13,7 +13,7 @@ They are not covered by the Conceptions license.
 
 Third-party material
 
-This product bundles third-party material under its own licenses, listed below.
+This product bundles third-party material under its own licenses. THIRD-PARTY-NOTICES.md lists every component; the notices below cover the font, logo and research sources. Paths below are inside the installed app.
 
 Montserrat font (frontend/assets/fonts/montserrat-*.ttf) - SIL Open Font License 1.1.
   Copyright 2011 The Montserrat Project Authors. https://github.com/JulietaUla/Montserrat
@@ -34,5 +34,5 @@ Research records from public services
 
 Conceptions retrieves records at run time from public services, including NIH RePORTER, NSF
 Award Search, UKRI Gateway to Research, EU CORDIS, Crossref, Europe PMC and Grants.gov. Those
-records, and any copies of them kept in this repository or in exported briefings, remain subject
+records, and any copies of them kept in the app or in exported briefings, remain subject
 to the terms of the service that supplied them.
