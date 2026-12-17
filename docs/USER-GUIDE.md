@@ -2,7 +2,7 @@
 
 ## Install the Mac app and run your first search
 
-Review the [license terms](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.7/LICENSE) before installing. This release is free for personal, noncommercial use and qualifying university work. Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations outside the university permission also need written permission. Optional services may cost extra. See **Account → About Conceptions** for the license terms.
+Review the [license terms](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.8/LICENSE) before installing. This release is free for personal, noncommercial use and qualifying university work. Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations outside the university permission also need written permission. Optional services may cost extra. See **Account → About Conceptions** for the license terms.
 
 Find a grant on your topic and check the award at its source.
 
@@ -159,7 +159,7 @@ If you start **Assess applied vs basic with AI**, choose **Cancel assessment** t
 
 ### Prepare a funder brief or comparison
 
-Select a funder's name. Edit **Title**. Under **Years**, enter the range and choose **Apply years**. Check **Scope**. Choose **Compare with…** to add up to four funders from the same search. Open a figure in the preview to see how it was calculated and which records contributed.
+Select a funder's name. Edit **Title**. Under **Years**, enter the range and choose **Apply years**. Check **Scope**. Choose **Compare with…** to add other funders from the same search. The list shows only funders you haven’t added yet. Open a figure in the preview to see how it was calculated and which records contributed.
 
 Under **Save**, choose **HTML** or **Markdown** to read, **CSV tables (.zip)** for spreadsheets or **Report bundle (.json)** to reuse the evidence. For a PDF, choose **Save as PDF…** and save from the print dialog. Use **Open saved report…** to reopen a bundle and **Rerender saved inputs** to recreate the report from those records.
 
@@ -602,7 +602,7 @@ For selected publications, the **Export summary** row at the end of the CSV give
 
 Save a search to run it again, or keep individual records for a reading list.
 
-If tab storage fills up, you can keep working with your selection in the open tab. The notice tells you how many records the tab can restore after a reload. If it restores records with fields missing, refresh the selection before saving or exporting.
+If tab storage fills up, you can keep working with your selection in the open tab. The notice tells you how many records the tab can restore after a reload. If you see **Earlier selection** after a reload, the latest selection did not fit. Open the selection bar to check which records were restored. Update the checks or choose **Clear** to start again. If the tab restores records with fields missing, refresh the selection before saving or exporting.
 
 ### Keep searches you will run again
 
@@ -710,7 +710,7 @@ The model needs a title and an English abstract, and it checks the language of t
 
 In a publication search, the model can suggest labels only for papers with a DOI that OpenAlex confirms it does not index. A missing DOI, a failed lookup or a low score can leave a paper without a suggestion.
 
-To [check suggestions](#group-records-by-goal-or-field), open **Classifications** beside the result or selection count. Choose a scheme and compare counts with and without inferred labels. In **Grants → Details**, look for **Inferred goals and fields**. The [validation table](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.7/docs/sources/field-classifications.md#reference-samples-for-the-local-model) combines labels across each sample. For a single label, open its count in **Classifications** and check the evidence.
+To [check suggestions](#group-records-by-goal-or-field), open **Classifications** beside the result or selection count. Choose a scheme and compare counts with and without inferred labels. In **Grants → Details**, look for **Inferred goals and fields**. The [validation table](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.8/docs/sources/field-classifications.md#reference-samples-for-the-local-model) combines labels across each sample. For a single label, open its count in **Classifications** and check the evidence.
 
 Back in **Local intelligence**, **Remove** deletes the download. Under **Classification cache**, **Clear** frees space while keeping the installation.
 
