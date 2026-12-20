@@ -2,7 +2,7 @@
 
 ## Install the Mac app and run your first search
 
-Review the [license terms](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.10/LICENSE) before installing. This release is free for personal, noncommercial use and qualifying university work. Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations that do not qualify under the university terms also need written permission. Optional services may cost extra. See **Account → About Conceptions** for the license terms.
+Review the [license terms](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.11/LICENSE) before installing. This release is free for personal, noncommercial use and qualifying university work. Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations that do not qualify under the university terms also need written permission. Optional services may cost extra. See **Account → About Conceptions** for the license terms.
 
 Find a grant on your topic and check the award at its source.
 
@@ -558,6 +558,8 @@ Check records across tabs to ask about them together. A paper and its metrics ap
 
 ### Read a checked answer and ask a follow-up
 
+Check an NSF grant and ask **Chat** or **Intelligence**, “Who leads this project and when does the award end?” Open the citation to check the names and dates. To see the original roles, open the grant, then open the source tag beside **Investigators** and choose **Raw source data**. Check the principal investigator role before attributing leadership.
+
 Ask a specific question, such as “Which of these projects used field trials?” Or choose a suggestion in **Intelligence**.
 
 - **Similar projects** uses your saved proposal or asks for **Your proposed research**.
@@ -711,7 +713,7 @@ The model needs a title and an English abstract, and it checks the language of t
 
 In a publication search, the model can suggest labels only for papers with a DOI that OpenAlex confirms it does not index. A missing DOI, a failed lookup or a low score can leave a paper without a suggestion.
 
-To [check suggestions](#group-records-by-goal-or-field), open **Classifications** beside the result or selection count. Choose a scheme and compare counts with and without inferred labels. In **Grants → Details**, look for **Inferred goals and fields**. The [validation table](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.10/docs/sources/field-classifications.md#reference-samples-for-the-local-model) combines labels across each sample. For a single label, open its count in **Classifications** and check the evidence.
+To [check suggestions](#group-records-by-goal-or-field), open **Classifications** beside the result or selection count. Choose a scheme and compare counts with and without inferred labels. In **Grants → Details**, look for **Inferred goals and fields**. The [validation table](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.11/docs/sources/field-classifications.md#reference-samples-for-the-local-model) combines labels across each sample. For a single label, open its count in **Classifications** and check the evidence.
 
 Back in **Local intelligence**, **Remove** deletes the download. Under **Classification cache**, **Clear** frees space while keeping the installation.
 
