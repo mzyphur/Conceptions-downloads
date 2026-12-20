@@ -2,7 +2,7 @@
 
 ## Install the Mac app and run your first search
 
-Review the [license terms](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.9/LICENSE) before installing. This release is free for personal, noncommercial use and qualifying university work. Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations that do not qualify under the university terms also need written permission. Optional services may cost extra. See **Account → About Conceptions** for the license terms.
+Review the [license terms](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.10/LICENSE) before installing. This release is free for personal, noncommercial use and qualifying university work. Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations that do not qualify under the university terms also need written permission. Optional services may cost extra. See **Account → About Conceptions** for the license terms.
 
 Find a grant on your topic and check the award at its source.
 
@@ -550,6 +550,8 @@ Check records and choose **Ask Intelligence**. Review **Selected** and remove an
 
 When you start a new **Chat**, checked records take priority. With none checked, a question about what’s shown uses the active tab. Choose **Show more** or expand earlier years to include rows that are still hidden. In **Analytics**, open a chart group to ask about the grants it lists. The chart totals still cover all matching records. For funding calls, check the calls you want to discuss. For **Themes**, **Investigator links** or **Compare searches**, select the grants first.
 
+**Available to Chat** shows which records you can ask about. After you send a question about a table or chart, check the line under the answer to see how many records Chat read, counted or compared.
+
 Conceptions checks available memory when it opens. Searches share that space for the records they keep as evidence. If a question needs the full results and some live records are unavailable, wait for the search to finish and ask again.
 
 Check records across tabs to ask about them together. A paper and its metrics appear together under **Publications with metrics**. Chat, Intelligence and a connected assistant read every checked record, in parts that fit the model, so a large selection can take several model calls. To narrow the question, remove records from the selection before asking.
@@ -709,7 +711,7 @@ The model needs a title and an English abstract, and it checks the language of t
 
 In a publication search, the model can suggest labels only for papers with a DOI that OpenAlex confirms it does not index. A missing DOI, a failed lookup or a low score can leave a paper without a suggestion.
 
-To [check suggestions](#group-records-by-goal-or-field), open **Classifications** beside the result or selection count. Choose a scheme and compare counts with and without inferred labels. In **Grants → Details**, look for **Inferred goals and fields**. The [validation table](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.9/docs/sources/field-classifications.md#reference-samples-for-the-local-model) combines labels across each sample. For a single label, open its count in **Classifications** and check the evidence.
+To [check suggestions](#group-records-by-goal-or-field), open **Classifications** beside the result or selection count. Choose a scheme and compare counts with and without inferred labels. In **Grants → Details**, look for **Inferred goals and fields**. The [validation table](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.10/docs/sources/field-classifications.md#reference-samples-for-the-local-model) combines labels across each sample. For a single label, open its count in **Classifications** and check the evidence.
 
 Back in **Local intelligence**, **Remove** deletes the download. Under **Classification cache**, **Clear** frees space while keeping the installation.
 
