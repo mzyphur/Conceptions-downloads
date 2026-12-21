@@ -57,7 +57,7 @@ Choose **Classifications** beside a result or selection count to group records b
 
 **Mac** (Apple silicon, M1 or later, macOS 14 or later; Intel Macs are not supported). Review the [free use terms](LICENSE) before downloading. Download [Conceptions.dmg](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions.dmg), open the disk image and drag Conceptions to Applications. Open Conceptions from Applications. Conceptions is signed and notarized. If macOS asks whether to open an app downloaded from the Internet, choose **Open**. Conceptions opens in its own window, with standard Mac menus and full screen. Press any key to skip the opening. Choose **Tour → Tour of Conceptions** for a short tour of the highlights. Open **Help → Conceptions Help** for the guide offline.
 
-Latest version: Conceptions 2.4.11, released 20 December 2026. [Release notes](https://github.com/mzyphur/Conceptions-downloads/releases/tag/v2.4.11)
+Latest version: Conceptions 2.5.0, released 21 December 2026. [Release notes](https://github.com/mzyphur/Conceptions-downloads/releases/tag/v2.5.0)
 
 ## What we stand for
 

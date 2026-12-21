@@ -2,7 +2,7 @@
 
 ## Install the Mac app and run your first search
 
-Review the [license terms](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.11/LICENSE) before installing. This release is free for personal, noncommercial use and qualifying university work. Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations that do not qualify under the university terms also need written permission. Optional services may cost extra. See **Account → About Conceptions** for the license terms.
+Review the [license terms](https://github.com/mzyphur/Conceptions-downloads/blob/v2.5.0/LICENSE) before installing. This release is free for personal, noncommercial use and qualifying university work. Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Government agencies and other organizations that do not qualify under the university terms also need written permission. Optional services may cost extra. See **Account → About Conceptions** for the license terms.
 
 Find a grant on your topic and check the award at its source.
 
@@ -56,7 +56,7 @@ For ARC grants, type part of a name or an abbreviation such as “UniMelb” und
 
 ### Read every ARC grant for institutions and years
 
-Choose ARC alone under **Award sources**. Set **Institutions** and both ends of **Start year**. Enter “Australian Research Council” as the query and choose **Search**. Check **Details** for the date of the ARC list and how much was read. A transferred award can appear under both administering institutions.
+Choose ARC alone under **Award sources**. Set **Institutions** and both ends of **Start year**. Enter “Australian Research Council” as the query and choose **Search**. Check **Details** for the date of the ARC list and how much was read. A transferred award can appear under both administering institutions. It counts once in the combined total. Check the award and ask **Chat** or **Intelligence** which institution administered it at announcement and which one administers it now.
 
 To update the list, open **Analytics → Details** and choose **Refresh ARC grants**. Use **Check ARC refresh** to see when the new list is available.
 
@@ -93,6 +93,8 @@ Use **Replace key** to change a key or **Remove** and **Remove key** to delete i
 In **Sources and APIs → Your keys (optional) → AI services**, add and save a key from OpenAI, Anthropic, Google Gemini, xAI, Mistral or Instats. Choose **Test connection** to send a short example without your research data. Saving a key does not run the test.
 
 In **AI**, check the connection and model before sending. **Automatic** prefers the signed-in command-line tool for your chosen service when available. Otherwise it can use your saved key. Choose **CLI** or **API key** to use only that connection. Conceptions remembers your choice for each service on this device. Instats AI uses its own key. If a request fails, the app keeps the selected connection. If the service rejects a key, replace it in **Sources and APIs**. If the balance or spending limit is exhausted, check the provider account. If the service sets a temporary rate limit, **Test connection** shows how long to wait when the service supplies a delay. It does not retry automatically.
+
+When you use a command-line tool, its local instructions may accompany your question. Conceptions asks the tool to answer from the selected records without searching the web. Some tool settings differ for these requests.
 
 ### Use ChatGPT through Codex CLI
 
@@ -275,7 +277,11 @@ For indexed publications, choose **Actions → Topic trends**, set the publicati
 
 Group grants and publications, including papers in **Metrics**. Other checked records stay selected and do not count toward the percentages. For creative works, use [Creative outputs](#compare-creative-outputs).
 
-Choose **Classifications** beside the result count for **Current results**, or beside the selected count for **Selected records**. Switching **Scope** doesn't change your checks. **Current results** includes the grants in the projects shown in the list. To include every project, keep loading the list until you've chosen **Show the last** and the number left, then reopen **Classifications**.
+Choose **Classifications** beside the result count for **Current results**, or beside the selected count for **Selected records**. Switching **Scope** doesn't change your checks. The records in **Current results** depend on where you open the panel.
+
+- **Grants** includes every loaded grant that matches your filters, including grants on later pages and earlier years in collapsed projects. Expanding the list leaves the counts unchanged.
+- **Outputs → Publications** includes the pages you’ve loaded. Load more publications to include them.
+- **Metrics** uses the papers in the current view and respects the active classification filter.
 
 If you open the panel during a search, counts can change as the model finishes. If the records change or you already have a chart or a record open, close and reopen **Classifications** to see the latest labels.
 
@@ -289,7 +295,7 @@ Open a count, choose a record title, then expand a label under **Record classifi
 
 Read **Precision** as the fraction of suggestions that matched a reference label in the evaluation. **Recall** tells you how many of the reference labels the model found. Check the denominators and the source of the reference labels. These figures describe past results across a sample. They can't tell you whether this particular record belongs in the group.
 
-A record can belong to several groups. Check how many selected records had no label or couldn't be read before comparing shares. In **Chat**, **Intelligence** or a connected assistant, try “Group my checked grants by Sustainable Development Goal” or “Group my current results by research field.” After closing **Classifications**, you can ask a connected assistant to show the records behind a count. If you change the selection, group the records again.
+Each share uses all eligible records in the chosen scope. A record can belong to several groups. Check how many records had no label or couldn’t be read before comparing shares. In **Chat**, **Intelligence** or a connected assistant, try “Group my checked grants by Sustainable Development Goal” or “Group my current results by research field.” After closing **Classifications**, you can ask a connected assistant to show the records behind a count. If you change the selection, group the records again.
 
 ### Compare creative outputs
 
@@ -331,6 +337,8 @@ Under **Ask who works on a topic at an institution**, enter a question such as �
 **People visible in these records** separates grant investigators from publication authors. Open a linked award or paper to check the evidence. An affiliation on a paper applies to that work. A grant may name several organizations without linking each person to one. When you refine a topic from this view in Chat or through a connected assistant, the current country and institution filters stay in place. Choose **All countries** or **All institutions** to widen the search. If opening a name would also show work outside the filter, check the evidence in **Researchers**.
 
 A researcher profile checks supported award references from the publications it has read. If you stop during the lookup, the partial profile shows the awards already returned. An award acknowledged in a paper does not establish that its author was an investigator.
+
+With the profile open, ask **Chat** how many grants list the researcher and which papers acknowledge them. When the paper names a listed award and the funder matches, the answer cites the paper and the award separately. The award counts once. Check the source links if the names or award numbers look similar.
 
 When you select researchers from grants, Conceptions checks their names against every retained award in the rows you select. If the evidence could refer to different people, filter the results to one grant and select again.
 
@@ -554,9 +562,13 @@ When you start a new **Chat**, checked records take priority. With none checked,
 
 Conceptions checks available memory when it opens. Searches share that space for the records they keep as evidence. If a question needs the full results and some live records are unavailable, wait for the search to finish and ask again.
 
-Check records across tabs to ask about them together. A paper and its metrics appear together under **Publications with metrics**. Chat, Intelligence and a connected assistant read every checked record, in parts that fit the model, so a large selection can take several model calls. To narrow the question, remove records from the selection before asking.
+Check records across tabs to ask about them together. A paper and its metrics appear together under **Publications with metrics**. Chat, Intelligence and a connected assistant read every checked record, in parts that fit the model, so a large selection can take several model calls. How much fits in one call depends on the AI service and model you choose. In a long conversation, Conceptions leaves out the oldest exchanges only when the next question would not fit otherwise, and a saved chat shows how many earlier exchanges were carried over. If a single grant field is too long for the chosen model, Conceptions says so and suggests a model with more room or opening the grant to read that field. To narrow the question, remove records from the selection before asking.
 
 ### Read a checked answer and ask a follow-up
+
+Check several grants or papers and give **Chat** or **Intelligence** a criterion. For example, ask “Which study has the strongest evidence of independent replication across sites? Cite the evidence.” Open the citations to check what each study actually reports. A proposal to replicate a finding does not show that the replication happened.
+
+A large comparison can take several passes. Each pass uses the same criterion. If the evidence cannot separate the leading studies, the answer can report a tie. If a pass fails, try again with the records still checked. You can also ask to leave out the previous choice for one answer without changing the checks.
 
 Check an NSF grant and ask **Chat** or **Intelligence**, “Who leads this project and when does the award end?” Open the citation to check the names and dates. To see the original roles, open the grant, then open the source tag beside **Investigators** and choose **Raw source data**. Check the principal investigator role before attributing leadership.
 
@@ -713,7 +725,7 @@ The model needs a title and an English abstract, and it checks the language of t
 
 In a publication search, the model can suggest labels only for papers with a DOI that OpenAlex confirms it does not index. A missing DOI, a failed lookup or a low score can leave a paper without a suggestion.
 
-To [check suggestions](#group-records-by-goal-or-field), open **Classifications** beside the result or selection count. Choose a scheme and compare counts with and without inferred labels. In **Grants → Details**, look for **Inferred goals and fields**. The [validation table](https://github.com/mzyphur/Conceptions-downloads/blob/v2.4.11/docs/sources/field-classifications.md#reference-samples-for-the-local-model) combines labels across each sample. For a single label, open its count in **Classifications** and check the evidence.
+To [check suggestions](#group-records-by-goal-or-field), open **Classifications** beside the result or selection count. Choose a scheme and compare counts with and without inferred labels. In **Grants → Details**, look for **Inferred goals and fields**. The [validation table](https://github.com/mzyphur/Conceptions-downloads/blob/v2.5.0/docs/sources/field-classifications.md#reference-samples-for-the-local-model) combines labels across each sample. For a single label, open its count in **Classifications** and check the evidence.
 
 Back in **Local intelligence**, **Remove** deletes the download. Under **Classification cache**, **Clear** frees space while keeping the installation.
 
@@ -771,3 +783,15 @@ Choose the microphone (**Start dictation**) in a search, proposal, **Chat** or *
 - Two-year mean citedness averages last year's citations to works the journal published in the preceding two years.
 - Subfield quartile places the journal in one of four groups by two-year mean citedness within its subfield.
 - Days left uses each deadline's stated offset or time zone, waiting until the day ends everywhere when no zone is stated.
+
+### Compare ARC application outcomes
+
+Add two to five Australian universities to **Compare**. Choose publication years and set **Grouping** to **Publication overview**. Choose **Run comparison**, then **ARC application outcomes**. The button appears when all the institutions are Australian.
+
+For each scheme and round, follow the link to the ARC table for that funding commencement year. Full application rows show applications considered and approved, the published success rate and funding in AUD. Expression-of-interest rows show applications considered and shortlisted, with the published shortlisting rate. Shortlisting does not mean the project received funding.
+
+Applications per 1,000 publications divide applications considered by the institution's OpenAlex publication count for the same year, multiplied by 1,000. The ratio needs a complete annual count and a nonzero denominator. It describes application volume relative to indexed output, not application success. A topic or subject filter does not apply to these institution-wide tables.
+
+Open the view's **Details** for totals checks, unavailable reports and unresolved institutions. A table whose institution rows disagree with its printed totals contributes no numbers. Missing figures are unavailable, never zero. If a report page cannot be read, **Details** links to it and the other reports keep their figures. Try again later. To correct the years or institutions, choose **Change**, then **Run comparison** and **ARC application outcomes** again.
+
+Choose **Save report** to save the displayed application outcomes with their source pages, checks and unavailable-report reasons, alongside the publication figures. Chat, Intelligence and connected assistants can run the same action. For example: “Show ARC Discovery Projects application outcomes for Monash University and The University of Melbourne for 2024 and 2025.” Other funders are not supported by this action yet.
