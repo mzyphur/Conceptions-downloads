@@ -27,12 +27,12 @@ New to the app? Start with [Your first hour](FIRST-HOUR.md) to install Conceptio
 
 1. Open **Find funding** and choose **Plan a grant from an abstract** (or paste your abstract directly into the search box and choose the button beside it). An abstract or just a topic is enough.
 2. Paste your **Abstract** (a **Title** is optional), and under **Plan with** choose **AI-assisted** or **Word search (no AI)**. If you have no abstract yet, enter a topic of two or more words, such as “workplace stress”.
-3. Choose **Plan this grant**, then review similar funded grants, researchers, papers, funders and matching calls. With an AI assistant, the plan also includes a suggested approach.
-4. Choose **Save report** for a Word file, a web page or, in the desktop app, a PDF to send to a co-author or your research office. **Export JSON** keeps the data.
+3. Choose **Plan this grant**, then review similar funded grants, researchers, papers, funders, and matching calls. With an AI assistant, the plan also includes a suggested approach.
+4. Choose **Save report** for a Word file, a web page, or, in the desktop app, a PDF to send to a co-author or your research office. **Export JSON** keeps the data.
 
 **What you get:** A structured grant plan from your abstract or topic, linking similar funded awards, funding calls with the closest first, and grants and papers you can verify at their sources. [Plan a grant from an abstract](../USER-GUIDE.md#plan-a-grant-from-an-abstract)
 
-![A grant plan on loneliness in adolescents: similar funded grants, the closest funding calls and a suggested approach](../images/screenshot-grant-plan.png)
+![A grant plan on loneliness in adolescents: similar funded grants, the closest funding calls, and a suggested approach](../images/screenshot-grant-plan.png)
 
 ### Which open calls fit me, and when do they close?
 
@@ -146,7 +146,7 @@ To find organizations active on the topic, open **Visualize → Networks → Par
 
 **What you get:** An interactive multi-column breakdown of a university's grants (and papers on request), exportable as tables, pictures, and Word, web-page, or desktop PDF reports (or requested in Chat with columns in any order). To compare award sizes, durations, and recipient types by scheme and jump straight to open calls, open **Visualize → Funding flows → Funders and schemes** (or run the built-in **Funding options for a topic** workflow). [See who is funded](../USER-GUIDE.md#see-who-is-funded) · [Funders and schemes](../USER-GUIDE.md#funders-and-schemes)
 
-![Who is funded for one university in the sources searched, with its funders, schemes and years side by side](../images/screenshot-who-is-funded.png)
+![Who is funded for one university in the sources searched, with its funders, schemes, and years side by side](../images/screenshot-who-is-funded.png)
 
 ### Should we pursue this call?
 
@@ -239,7 +239,7 @@ To find organizations active on the topic, open **Visualize → Networks → Par
 
 **What you get:** **What came of it** can link grants to papers, guidelines, trials, and patents. Choose **Read datasets and software too** to check linked papers for those outputs. Open **Details** to see which sources were not read. Choose **Continue** after stopping or **Try again** if a source failed. [What came of this grant](../USER-GUIDE.md#what-came-of-this-grant)
 
-For one researcher, choose **Person** under **About** in Visualize and confirm the person. Switch between **Networks**, **Funding flows** and **Outcomes** for the same person and years. Follow a count to its grants or papers, or choose **Return to these grants** to recover the search and the grants you ticked. [Follow a researcher’s grants](../USER-GUIDE.md#follow-a-researchers-grants)
+For one researcher, choose **Person** under **About** in Visualize and confirm the person. Switch between **Networks**, **Funding flows**, and **Outcomes** for the same person and years. Follow a count to its grants or papers, or choose **Return to these grants** to recover the search and the grants you ticked. [Follow a researcher’s grants](../USER-GUIDE.md#follow-a-researchers-grants)
 
 ### How is the money shared?
 
@@ -281,7 +281,7 @@ For one researcher, choose **Person** under **About** in Visualize and confirm t
 2. Choose **Actions → Check open access**. Under **Preset**, select **UKRI open access policy: research articles** or **Enter a policy** for your own rules, then choose **Check**.
 3. Open any result count to see which free version and license were checked, which fell short, and which could not be verified, then save the report.
 
-**What you get:** A policy compliance breakdown with per-paper evidence of publisher versions, repository copies, licenses, and unchecked DOIs. [Check the official version, free copies and notices](../USER-GUIDE.md#check-the-official-version-free-copies-and-notices)
+**What you get:** A policy compliance breakdown with per-paper evidence of publisher versions, repository copies, licenses, and unchecked DOIs. [Check the official version, free copies, and notices](../USER-GUIDE.md#check-the-official-version-free-copies-and-notices)
 
 ### Are there corrections or retractions in this set?
 
@@ -291,7 +291,7 @@ For one researcher, choose **Person** under **About** in Visualize and confirm t
 
 **In Chat:** With papers ticked: "Check my selected papers for retractions, corrections, or expressions of concern."
 
-**What you get:** Grouped notice counts with direct links to the official notice records, separating papers without DOIs as unchecked. [Check the official version, free copies and notices](../USER-GUIDE.md#check-the-official-version-free-copies-and-notices)
+**What you get:** Grouped notice counts with direct links to the official notice records, separating papers without DOIs as unchecked. [Check the official version, free copies, and notices](../USER-GUIDE.md#check-the-official-version-free-copies-and-notices)
 
 ### Who can review this without a conflict?
 
@@ -343,13 +343,13 @@ For one researcher, choose **Person** under **About** in Visualize and confirm t
 2. In **More actions**, choose **Access options** or the access status shown. Compare **Official version** with **Free versions** and their licenses.
 3. For papers with a DOI, check **More actions → Publication notices** for corrections, retractions, or expressions of concern before citing.
 
-**What you get:** Direct links to the publisher version, verified free copies with license details, and any editorial notices on that DOI. [Check the official version, free copies and notices](../USER-GUIDE.md#check-the-official-version-free-copies-and-notices)
+**What you get:** Direct links to the publisher version, verified free copies with license details, and any editorial notices on that DOI. [Check the official version, free copies, and notices](../USER-GUIDE.md#check-the-official-version-free-copies-and-notices)
 
 *Also useful for research students:* [Which open calls fit me, and when do they close?](#which-open-calls-fit-me-and-when-do-they-close) (select **PhD in progress** under **Applying as → PhD** for scholarships and fellowships).
 
 ## Repeat a piece of work
 
-Open **Workflows** when you need to run the same multi-step search, count, map, and report again for another university, topic, or applicant. Each run reads fresh public records through one form, saves its own copy under **Earlier runs** (up to 100 runs per workflow), and exports as Word, a web page, or (in the desktop app) **PDF**. Conceptions comes with **Research environment**, **Funding options for a topic**, **Strengths beside other universities**, **Partners on a topic** and **Track record for a call**. The first four reports open with what the report is, what it shows and how to use it. You can save your own sequences from Chat or Intelligence, set **Office rules**, and share workflow files with colleagues.
+Open **Workflows** when you need to run the same multi-step search, count, map, and report again for another university, topic, or applicant. Each run reads fresh public records through one form, saves its own copy under **Earlier runs** (up to 100 runs per workflow), and exports as Word, a web page, or (in the desktop app) **PDF**. Conceptions comes with **Research environment**, **Funding options for a topic**, **Strengths beside other universities**, **Partners on a topic**, and **Track record for a call**. The first four reports open with what the report is, what it shows, and how to use it. You can save your own sequences from Chat or Intelligence, set **Office rules**, and share workflow files with colleagues.
 
 ### Justify a university's research environment on a topic
 
@@ -409,4 +409,4 @@ Open **Workflows** when you need to run the same multi-step search, count, map, 
 
 **In Chat:** After opening the file in **Workflows**, ask "Which workflows do I have, and what does each give me?" and run the imported workflow by name.
 
-**What you get:** A portable workflow file holding only Conceptions steps, blanks, and fixed settings (no API keys, search results, or typed form answers). [Change, copy or share a workflow](../USER-GUIDE.md#change-copy-or-share-a-workflow)
+**What you get:** A portable workflow file holding only Conceptions steps, blanks, and fixed settings (no API keys, search results, or typed form answers). [Change, copy, or share a workflow](../USER-GUIDE.md#change-copy-or-share-a-workflow)

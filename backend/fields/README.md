@@ -2,7 +2,7 @@
 
 Conceptions uses these published tables to compare research fields across classification systems.
 
-## Source files, credits and licenses
+## Source files, credits, and licenses
 
 ### Australian and New Zealand Standard Research Classification 2020 Correspondence Table - Fields of Research and Development 2015
 - **File:** `anzsrc2020for_ford_correspondence.xlsx`
@@ -11,7 +11,7 @@ Conceptions uses these published tables to compare research fields across classi
 - **Source URL:** https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020for_ford_correspondence.xlsx
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Credit:** Australian Bureau of Statistics and Stats NZ; (c) Commonwealth of Australia 2020; (c) Crown Copyright New Zealand 2020.
-- **Changes:** Extracted Table 1 into CSV preserving text FORD codes (including 2.10), partial (p) and bold flags, 6-digit inclusions/exclusions and explanatory notes. Left unclassified: conflicting 4-digit placements and labels (3009, 3214, 3602) and 6-digit inclusions/exclusions whose labels contradict the official ANZSRC 2020 FoR vocabulary or conflict across FORD subfields.
+- **Changes:** Extracted Table 1 into CSV preserving text FORD codes (including 2.10), partial (p) and bold flags, 6-digit inclusions/exclusions, and explanatory notes. Left unclassified: conflicting 4-digit placements and labels (3009, 3214, 3602) and 6-digit inclusions/exclusions whose labels contradict the official ANZSRC 2020 FoR vocabulary or conflict across FORD subfields.
 
 ### 1297.0 ANZSRC - Australian and New Zealand Standard Research Classification, 2020 - Correspondence Tables
 - **File:** `anzsrc2020_anzsrc2008_correspondences.xlsx`

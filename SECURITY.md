@@ -2,11 +2,11 @@
 
 ## Search and saved information
 
-Conceptions runs on your computer. When you search, the services you choose receive your query and the filters needed to find records. When a search has no full match, Conceptions may send unfamiliar words and other main search words to OpenAlex (`api.openalex.org`) for spelling suggestions. It skips this check for text it recognizes as prose or an abstract. The app saves search settings, results you choose to keep, your profile and funding groups locally in browser or app storage.
+Conceptions runs on your computer. When you search, the services you choose receive your query and the filters needed to find records. When a search has no full match, Conceptions may send unfamiliar words and other main search words to OpenAlex (`api.openalex.org`) for spelling suggestions. It skips this check for text it recognizes as prose or an abstract. The app saves search settings, results you choose to keep, your profile, and funding groups locally in browser or app storage.
 
 While it is open, Conceptions answers only its own windows and an assistant you connect: at each start it makes a new random secret, and other programs and web pages that lack it are refused.
 
-Saved chats can include questions, replies, citation checks, source records and model names. Interactive reports built with **Save → Report…** keep their text, counts, record IDs and pictures locally, without source records or API keys. **Save as PDF** prints report HTML in a hidden desktop web view with scripts and network access disabled. Saved chats, kept reports, saved comparisons and creative registers stay on your computer (`~/Library/Application Support/Conceptions/` on macOS; `%LOCALAPPDATA%\ai.instats.conceptions\` on Windows) until you delete them. Desktop launcher and server logs (`launcher.log`, `instats-*.log`) and fallback saved reports stay in `~/Library/Application Support/ai.instats.conceptions/` on macOS and `%LOCALAPPDATA%\ai.instats.conceptions\` on Windows, with no API keys or tokens. Check exported reports and briefings before sharing them.
+Saved chats can include questions, replies, citation checks, source records, and model names. Interactive reports built with **Save → Report…** keep their text, counts, record IDs, and pictures locally, without source records or API keys. **Save as PDF** prints report HTML in a hidden desktop web view with scripts and network access disabled. Saved chats, kept reports, saved comparisons, and creative registers stay on your computer (`~/Library/Application Support/Conceptions/` on macOS; `%LOCALAPPDATA%\ai.instats.conceptions\` on Windows) until you delete them. Desktop launcher and server logs (`launcher.log`, `instats-*.log`) and fallback saved reports stay in `~/Library/Application Support/ai.instats.conceptions/` on macOS and `%LOCALAPPDATA%\ai.instats.conceptions\` on Windows, with no API keys or tokens. Check exported reports and briefings before sharing them.
 
 ## Addresses Conceptions contacts
 
@@ -25,9 +25,9 @@ Conceptions can also read public staff pages you choose and approved funding-cal
 
 ## Keys and sign-in
 
-Conceptions saves search-source keys, OpenAIRE refresh tokens and AI service keys entered under **Sources and APIs → Your keys (optional)** in your Mac’s login Keychain or, on Windows, your account’s Credential Manager (this computer only, up to 2,560 bytes). If system credential storage is unavailable, the app does not save them elsewhere. Each key goes only to its service. Conceptions checks the address of every request it sends to another computer and sends it over HTTPS only.
+Conceptions saves search-source keys, OpenAIRE refresh tokens, and AI service keys entered under **Sources and APIs → Your keys (optional)** in your Mac’s login Keychain or, on Windows, your account’s Credential Manager (this computer only, up to 2,560 bytes). If system credential storage is unavailable, the app does not save them elsewhere. Each key goes only to its service. Conceptions checks the address of every request it sends to another computer and sends it over HTTPS only.
 
-You can use an OpenAI, Anthropic, Google Gemini, xAI, Mistral or Instats key. API calls to Instats AI use the OpenAI standard and go directly to `instats.ai`. Saving a key makes no test request. **Test connection** sends a short example to that service without your research records. Removing a key cannot recall requests already sent. For OpenAI and xAI, the app asks the service to store responses to support follow-ups. This includes connection checks. Each service’s retention terms apply.
+You can use an OpenAI, Anthropic, Google Gemini, xAI, Mistral, or Instats key. API calls to Instats AI use the OpenAI standard and go directly to `instats.ai`. Saving a key makes no test request. **Test connection** sends a short example to that service without your research records. Removing a key cannot recall requests already sent. For OpenAI and xAI, the app asks the service to store responses to support follow-ups. This includes connection checks. Each service’s retention terms apply.
 
 ## Chat and Intelligence
 
@@ -45,23 +45,23 @@ When you plan a grant, public sources receive search terms drawn from your propo
 
 ## Connecting another assistant
 
-Connecting a client gives it access to public records in the paired window. It can run searches, change selections, open records and request reports. Keep the configuration private. Check the model and question shown in Intelligence before allowing checked answers. Approval applies to that pairing. Choose **Not now** to decline.
+Connecting a client gives it access to public records in the paired window. It can run searches, change selections, open records, and request reports. Keep the configuration private. Check the model and question shown in Intelligence before allowing checked answers. Approval applies to that pairing. Choose **Not now** to decline.
 
-When a connected assistant requests a researcher report, Conceptions asks separately about the summary. **Allow** sends the selected researchers’ award titles, abstracts, names and chart figures to the named AI service for that report only. **Not now** keeps the awards and charts without sending that material for a summary. **Stop** cancels the request.
+When a connected assistant requests a researcher report, Conceptions asks separately about the summary. **Allow** sends the selected researchers’ award titles, abstracts, names, and chart figures to the named AI service for that report only. **Not now** keeps the awards and charts without sending that material for a summary. **Stop** cancels the request.
 
 To disconnect, choose **Account → Connect Claude → Turn off connection** or **Account → Compare studies → Turn off connection**. Quitting Conceptions or pairing a different window also ends the connection. A new launch requires a new pairing.
 
 ## Dictation
 
-Mac dictation uses Apple's on-device Speech framework. Conceptions checks local recognition support and requires on-device recognition, with no network recognition fallback. Audio is held transiently in memory, never saved or logged by Conceptions, and never sent to an AI model. Only the resulting draft text can be submitted through the normal search or Send action. The app requests microphone access at first use. On some macOS versions it also asks for Speech Recognition access. Denial leaves typing usable. Capture stops on editing, submission, closing or hiding the app, sleep, audio interruption or quit.
+Mac dictation uses Apple's on-device Speech framework. Conceptions checks local recognition support and requires on-device recognition, with no network recognition fallback. Audio is held transiently in memory, never saved or logged by Conceptions, and never sent to an AI model. Only the resulting draft text can be submitted through the normal search or Send action. The app requests microphone access at first use. On some macOS versions it also asks for Speech Recognition access. Denial leaves typing usable. Capture stops on editing, submission, closing or hiding the app, sleep, audio interruption, or quit.
 
 On macOS 26 or later, choosing **Download** asks macOS to fetch speech files for the selected language from Apple. Listing languages and checking availability never start a download. macOS manages the files and may share or retry a request. Stop cancels the app’s request. Only installed files are used for recognition. Downloading does not activate the microphone.
 
-Windows dictation recognizes speech on the computer with the open-source whisper.cpp engine and OpenAI's Whisper `base` model, with no network recognition. Choosing **Download** fetches the model once over HTTPS from GitHub's Conceptions release page, following HTTPS download redirects. The app checks its size and SHA-256 hash against the values built into the app before keeping it in `%LOCALAPPDATA%\ai.instats.conceptions\speech-models`, and removes a file that fails the check. Listing languages and checking availability never start a download, and downloading does not turn the microphone on. Audio comes from the default microphone, is held in memory only, and is never saved, logged or sent to an AI model or any network service. Windows has no per-app microphone permission for desktop apps: the switch **Let desktop apps access your microphone** in Windows Settings controls access. Capture stops on editing, submission, closing or hiding the app, a change of audio device or quit, and a few seconds after speech ends.
+Windows dictation recognizes speech on the computer with the open-source whisper.cpp engine and OpenAI's Whisper `base` model, with no network recognition. Choosing **Download** fetches the model once over HTTPS from GitHub's Conceptions release page, following HTTPS download redirects. The app checks its size and SHA-256 hash against the values built into the app before keeping it in `%LOCALAPPDATA%\ai.instats.conceptions\speech-models`, and removes a file that fails the check. Listing languages and checking availability never start a download, and downloading does not turn the microphone on. Audio comes from the default microphone, is held in memory only, and is never saved, logged, or sent to an AI model or any network service. Windows has no per-app microphone permission for desktop apps: the switch **Let desktop apps access your microphone** in Windows Settings controls access. Capture stops on editing, submission, closing or hiding the app, a change of audio device, or quit, and a few seconds after speech ends.
 
 ## Checking for updates
 
-At launch, the installed Mac or Windows app asks GitHub once for the latest release. It sends a HEAD request without search terms, records or API keys. The check does not download or install an update. The [latest release](https://github.com/mzyphur/Conceptions-downloads/releases/latest) provides Conceptions.dmg for Mac and Conceptions-Setup.exe for Windows.
+At launch, the installed Mac or Windows app asks GitHub once for the latest release. It sends a HEAD request without search terms, records, or API keys. The check does not download or install an update. The [latest release](https://github.com/mzyphur/Conceptions-downloads/releases/latest) provides Conceptions.dmg for Mac and Conceptions-Setup.exe for Windows.
 
 ## Local reference lists and caches
 
@@ -85,7 +85,7 @@ When **What came of it** checks NIH grants without a saved USPTO key, Conception
 | Kept reports and saved results (`reports`, `uses`, `grant-impact`, `abstract-plans`, `promotion-cases`, `peer-comparisons`, and `office-rules`) | `~/Library/Application Support/Conceptions/saved-results/` | `%LOCALAPPDATA%\ai.instats.conceptions\saved-results\` |
 | Saved workflows and their runs | `~/Library/Application Support/Conceptions/saved-results/workflows/` and `saved-results/workflow-runs/` | `%LOCALAPPDATA%\ai.instats.conceptions\saved-results\workflows\` and `saved-results\workflow-runs\` |
 | Exported report fallback folder (when the chosen folder cannot be written) | `~/Library/Application Support/ai.instats.conceptions/reports/` | `%LOCALAPPDATA%\ai.instats.conceptions\reports\` |
-| Saved unit comparisons, capability results, call decision briefs, record checks, creative registers, field periods, and assistant pairing | `~/Library/Application Support/Conceptions/` (`unit-comparisons-v1.json`, `capability-sets-v1.json`, `call-briefs-v1.json` and their `.d/` folders, `record-statements-v1.json`, `creative-registers-v1.json`, `field-periods/`, and `assistant-connection.json`) | `%LOCALAPPDATA%\ai.instats.conceptions\` (same file and folder names) |
+| Saved unit comparisons, capability results, call decision briefs, record checks, creative registers, field periods, and assistant pairing | `~/Library/Application Support/Conceptions/` (`unit-comparisons-v1.json`, `capability-sets-v1.json`, `call-briefs-v1.json`, and their `.d/` folders, `record-statements-v1.json`, `creative-registers-v1.json`, `field-periods/`, and `assistant-connection.json`) | `%LOCALAPPDATA%\ai.instats.conceptions\` (same file and folder names) |
 | Australian health award lists (NHMRC and MRFF) | `~/Library/Application Support/Conceptions/health-awards/` | `%LOCALAPPDATA%\ai.instats.conceptions\health-awards\` |
 | NIH iEdison patent list | `~/Library/Application Support/Conceptions/nih-patents/` | `%LOCALAPPDATA%\ai.instats.conceptions\nih-patents\` |
 | Optional local classification model | `~/Library/Application Support/Conceptions/classification-models/` | `%LOCALAPPDATA%\ai.instats.conceptions\classification-models\` |
@@ -103,7 +103,7 @@ The app tracks active sessions in `running/` under its app data folder. Command-
 
 ## Optional local classification model
 
-The model is downloaded only after someone chooses **Download** in Local intelligence. The app manifest pins the HTTPS release on the Conceptions downloads page, the asset names, exact sizes and SHA-256 digests for the encoder graph, weights, tokenizer and classification heads. Requests follow HTTPS redirects to GitHub's release asset hosts. They send no search text, record data, account credentials or provider keys.
+The model is downloaded only after someone chooses **Download** in Local intelligence. The app manifest pins the HTTPS release on the Conceptions downloads page, the asset names, exact sizes, and SHA-256 digests for the encoder graph, weights, tokenizer, and classification heads. Requests follow HTTPS redirects to GitHub's release asset hosts. They send no search text, record data, account credentials, or provider keys.
 
 Conceptions checks the files before moving them into use and checks them again before opening the model. Incomplete downloads stay in a staging directory. Model files live under `classification-models/` in the app data folder, and the model runs on the device. Cached vectors and classifications stay on the device (`~/.cache/conceptions/classification/` on macOS; `%LOCALAPPDATA%\ai.instats.conceptions\classification\` on Windows). **Remove** deletes the model files, including staged files. **Clear** deletes the classification cache. Only you can use these controls in the app. A connected assistant cannot download or remove the model or clear its cache.
 
@@ -113,11 +113,11 @@ Choose files only from a trusted school register. Preview and acceptance happen 
 
 ## Workflows
 
-A workflow file holds only the app’s own steps, form blanks and fixed settings. It holds no program code, API keys, search results, form entries or paths on your computer. Opening a workflow file runs nothing until you choose **Run**. Saved workflows and up to 100 recent runs of each stay in your Conceptions app data folder (`saved-results/workflows/` and `saved-results/workflow-runs/`), with no API keys.
+A workflow file holds only the app’s own steps, form blanks, and fixed settings. It holds no program code, API keys, search results, form entries, or paths on your computer. Opening a workflow file runs nothing until you choose **Run**. Saved workflows and up to 100 recent runs of each stay in your Conceptions app data folder (`saved-results/workflows/` and `saved-results/workflow-runs/`), with no API keys.
 
 ## Report a vulnerability
 
-Please report security problems privately by email to [conceptions@instats.org](mailto:conceptions@instats.org), with "Security" in the subject line, not in a public issue. Include what you found, how to reproduce it and which version you used. We'll acknowledge your report and keep you updated while we fix it.
+Please report security problems privately by email to [conceptions@instats.org](mailto:conceptions@instats.org), with "Security" in the subject line, not in a public issue. Include what you found, how to reproduce it, and which version you used. We'll acknowledge your report and keep you updated while we fix it.
 
 ## Supported versions
 

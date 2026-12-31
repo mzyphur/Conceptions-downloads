@@ -2,20 +2,20 @@
 
 Conceptions uses the OECD Frascati Manual 2015 Fields of Research and Development (FORD) hierarchy (6 broad fields and 42 subfields) as the hub classification when comparing research fields across sources. The [published correspondence tables](../../backend/fields/README.md) show where each mapping comes from. Original source codes are always kept alongside mapped values.
 
-## Published tables, coverage and licenses
+## Published tables, coverage, and licenses
 
-| Correspondence | Pinned files | Coverage and rules | Source, credit and license |
+| Correspondence | Pinned files | Coverage and rules | Source, credit, and license |
 |---|---|---|---|
 | **ANZSRC FoR 2020 → OECD FORD 2015** | `backend/fields/ford_2015.csv`, `backend/fields/anzsrc2020_for_to_ford.csv` | 538 rows from ABS Table 1 covering 2-digit divisions, 4-digit groups (`partial` and `bold` flags kept), 6-digit inclusions and exclusions, and explanatory notes. Preserves text codes including `2.10`. Six-digit inclusions override 4-digit placements (for example `410401 → 1.6`, while `4104` at 4-digit level stays a partial candidate for `1.5` and `1.6`). Conflicting placements and labels are left unclassified: 4-digit groups `3009`, `3214`, `3602` and 11 mis-coded or conflicting 6-digit fields (`440708`, `450101`, `450104`, `450111`, `450112`, `450115`, `450116`, `450117`, `450126`, `450303`, `451805`). Four 2020 groups absent from Table 1 (`3099`, `4299`, `4519`, `5005`) stay unmapped. | Australian Bureau of Statistics and Stats NZ (released 30 June 2020). © Commonwealth of Australia 2020; © Crown Copyright New Zealand 2020. [ABS correspondence file](https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020for_ford_correspondence.xlsx) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | **ANZSRC FoR 2020 ↔ 2008** | `backend/fields/anzsrc2020_to_2008.csv`, `backend/fields/anzsrc2008_to_2020.csv` | Separate directional tables (2,460 rows for 2020 → 2008; 2,442 distinct rows for 2008 → 2020 after deduplicating one exact repeated row, row 652 `080303 → 460404`). Preserves leading zeros and partial (`p`) flags. A 2008 group or division expands across its complete 6-digit 2008 vocabulary; multi-path or partial splits remain candidates unless every descendant path is complete and converges on one FORD code. Missing edition is never guessed from code ranges or award year. | Australian Bureau of Statistics and Stats NZ (released 24 October 2025). © Commonwealth of Australia 2025; © Crown Copyright New Zealand 2025. [ABS correspondence file](https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/2020/anzsrc2020_anzsrc2008_correspondences.xlsx) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| **ASJC / OpenAlex subfield → OECD FORD 2015** | `backend/fields/asjc_to_ford.csv`, `backend/fields/openalex_subfields.csv` | 390 ASJC → FORD pairs across 333 distinct ASJC codes (covering 38 of 42 FORD subfields; `2.8`, `2.10`, `3.5` and `4.4` have no Annex 4 row). Genuine multi-tag rows such as `3312` (`5.4` and `5.6`) count under each assigned FORD subfield. OpenAlex subfields (252 total) join only when both numeric ID and normalized label words match Annex 4 (accounting for British/American spellings and reordered parenthetical clinical labels such as `2728` OpenAlex `Clinical Neurology` against Annex 4 `Neurology (clinical)`): **251 of 252** match; **1** stays unmapped due to a scope difference (`3306` OpenAlex `Health` against Annex 4 `Health (social science)`). For broad FORD `3` (Medical and health sciences), 83 verified OpenAlex subfields match, fitting within OpenAlex's 100-value OR filter limit. | © European Union, 2021. European Commission, Directorate-General for Research and Innovation, *She Figures Handbook 2021*, Annex 4 (PDF pages 197–212; printed pages 185–200). [DOI 10.2777/003736](https://doi.org/10.2777/003736) · [Commission Decision 2011/833/EU](https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng) (reuse authorized with acknowledgment; third-party exceptions in the handbook do not apply to the extracted code pairs). OpenAlex subfields taxonomy: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). |
-| **OpenAIRE Fields of Science (`dnet:fos`) → OECD FORD 2015** | `backend/fields/openaire_fos_to_ford.csv` | 46 OECD-aligned terms (6 two-digit top-level fields `01`–`06` and 40 four-digit subfields `0101`–`0604`; `dnet:fos` omits `0107` and `0605`). Parsing requires both the numeric prefix and the normalized official label to agree (for example `0207 environmental engineering → 2.7` and `02 engineering and technology → 2`). Level-3 six-digit terms, missing prefixes and mismatched prefix/label pairs stay unclassified. | OpenAIRE Graph Fields of Science vocabulary (`dnet:fos`). [OpenAIRE FOS documentation](https://graph.openaire.eu/docs/apis/graph-api/research-products/fields-of-science/) · [OpenAIRE Graph API terms](https://graph.openaire.eu/docs/apis/terms/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **ASJC / OpenAlex subfield → OECD FORD 2015** | `backend/fields/asjc_to_ford.csv`, `backend/fields/openalex_subfields.csv` | 390 ASJC → FORD pairs across 333 distinct ASJC codes (covering 38 of 42 FORD subfields; `2.8`, `2.10`, `3.5`, and `4.4` have no Annex 4 row). Genuine multi-tag rows such as `3312` (`5.4` and `5.6`) count under each assigned FORD subfield. OpenAlex subfields (252 total) join only when both numeric ID and normalized label words match Annex 4 (accounting for British/American spellings and reordered parenthetical clinical labels such as `2728` OpenAlex `Clinical Neurology` against Annex 4 `Neurology (clinical)`): **251 of 252** match; **1** stays unmapped due to a scope difference (`3306` OpenAlex `Health` against Annex 4 `Health (social science)`). For broad FORD `3` (Medical and health sciences), 83 verified OpenAlex subfields match, fitting within OpenAlex's 100-value OR filter limit. | © European Union, 2021. European Commission, Directorate-General for Research and Innovation, *She Figures Handbook 2021*, Annex 4 (PDF pages 197–212; printed pages 185–200). [DOI 10.2777/003736](https://doi.org/10.2777/003736) · [Commission Decision 2011/833/EU](https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng) (reuse authorized with acknowledgment; third-party exceptions in the handbook do not apply to the extracted code pairs). OpenAlex subfields taxonomy: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). |
+| **OpenAIRE Fields of Science (`dnet:fos`) → OECD FORD 2015** | `backend/fields/openaire_fos_to_ford.csv` | 46 OECD-aligned terms (6 two-digit top-level fields `01`–`06` and 40 four-digit subfields `0101`–`0604`; `dnet:fos` omits `0107` and `0605`). Parsing requires both the numeric prefix and the normalized official label to agree (for example `0207 environmental engineering → 2.7` and `02 engineering and technology → 2`). Level-3 six-digit terms, missing prefixes, and mismatched prefix/label pairs stay unclassified. | OpenAIRE Graph Fields of Science vocabulary (`dnet:fos`). [OpenAIRE FOS documentation](https://graph.openaire.eu/docs/apis/graph-api/research-products/fields-of-science/) · [OpenAIRE Graph API terms](https://graph.openaire.eu/docs/apis/terms/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Candidate mappings and limits
 
-- **Broader-to-finer mappings stay outside totals.** Projecting a broad field into a more detailed scheme (for example `FORD 1.6` to ANZSRC FoR 2020 groups `3101`, `3103` and `3104`) marks the matches as possible mappings and excludes them from group totals.
+- **Broader-to-finer mappings stay outside totals.** Projecting a broad field into a more detailed scheme (for example `FORD 1.6` to ANZSRC FoR 2020 groups `3101`, `3103`, and `3104`) marks the matches as possible mappings and excludes them from group totals.
 - **No bundled ARC records.** ARC award codes are mapped at runtime from the record's own primary field and edition; no ARC dataset is bundled.
-- **Third-party license boundaries.** UK HESA (HECoS/JACS → CAH), US NCSES/NSF directorates and NIH RCDC have no licensed award-level FORD correspondence bundled here and stay outside these tables.
+- **Third-party license boundaries.** UK HESA (HECoS/JACS → CAH), US NCSES/NSF directorates, and NIH RCDC have no licensed award-level FORD correspondence bundled here and stay outside these tables.
 
 ## Local inference
 
@@ -31,11 +31,11 @@ The 378 nonempty query lines come from [Aurora v5](https://doi.org/10.5281/zenod
 Universities Network, René Otten, Eike Spielberg, Felix Schmidt, Maurice Vanderfeesten,
 Alessandro Arienzo, Roberto delle Donne, Ignasi Salvadó Estivill, José Luis González Ugarte,
 Didier Vercueil, Nykohla Strong, Linda Hasse, Ane Sesma, Baldvin Zarioh, Friedrich Gaigg,
-Nicolien van der Grijp and Yasin Gunes.
+Nicolien van der Grijp, and Yasin Gunes.
 
 Conceptions normalizes quoted terms and retains the original
 zero-based line index for each goal. The matcher case-folds words and evaluates
-phrases, wildcards, exclusions and unordered proximity within the title and
+phrases, wildcards, exclusions, and unordered proximity within the title and
 abstract separately. W/n permits up to n intervening words. It uses neither
 indexed keywords nor stemming. The first matching span retains the original
 punctuation and character offsets. The rules run without a download.
@@ -54,7 +54,7 @@ In those cases the text check alone determines language eligibility.
 ARC awards require ARC's own project title, not the label the app shows
 while a title is unknown. In a
 publication search, local scoring requires a DOI that OpenAlex checked
-and could not match. A missing DOI, an interrupted lookup or an OpenAlex
+and could not match. A missing DOI, an interrupted lookup, or an OpenAlex
 work without a field does not qualify. The app checks goals and fields
 separately. A supplied or mapped field takes precedence over inferred
 fields, but a record can still qualify for an inferred goal. A source
@@ -62,8 +62,8 @@ that could not be read or that explicitly returned an empty classification
 blocks suggestions of that kind.
 
 For each record type, the scoring files
-give the weights, bias, cutoff and reference counts for each label. The app
-takes a dot product with the normalized embedding, adds the bias and applies
+give the weights, bias, cutoff, and reference counts for each label. The app
+takes a dot product with the normalized embedding, adds the bias, and applies
 the logistic function. A label needs a numeric cutoff and valid measurements.
 Several labels can qualify for one record. FoR divisions are specific to
 an edition. The two editions use the same embedding and separate scoring
@@ -85,7 +85,7 @@ suggests it on another record.
 
 The evaluation measures agreement before source precedence. It counts
 record and label pairs. A record can contribute to more than one label.
-Source labels, mapped fields and labels assigned by a separate model
+Source labels, mapped fields, and labels assigned by a separate model
 have different limitations. Agreement with OpenAlex goal tags may be higher
 because OpenAlex uses a related model. Rates on a sample enriched for rare
 labels can differ from those on a general search. Use these figures to judge the sample. Performance on a new source can vary.
@@ -115,7 +115,7 @@ division alone.
   publications form a subset of the 2020 sample with unambiguous mappings
   into 2008. Accuracy against original 2008 publication codes remains unknown.
 - **FORD.** The grant references use ARC mappings, CORDIS subjects, UKRI
-  subject areas and proxies based on NSF directorates and NIH funding.
+  subject areas, and proxies based on NSF directorates and NIH funding.
   An agency proxy can miss other fields in a multidisciplinary grant.
   The publication sample has 75 articles per broad field, mapped from
   OpenAlex subfields.
@@ -127,8 +127,8 @@ The samples can overlap. Keep the denominators separate. Before comparing
 institutions, check how many records each source classified and how the
 counts change when you include inferred labels.
 
-The grant samples produced no suggestions for SDGs 1, 5 and 17 or FoR
-2020 divisions 33, 43 and 50. Precision for those labels is unmeasured.
+The grant samples produced no suggestions for SDGs 1, 5, and 17 or FoR
+2020 divisions 33, 43, and 50. Precision for those labels is unmeasured.
 Conceptions can suggest FoR 2008 division 07 (Agricultural and Veterinary
 Sciences) for publications. The validation data contain no predictions or
 reference assignments for this division, so precision and recall are unavailable.

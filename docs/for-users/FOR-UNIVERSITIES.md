@@ -22,7 +22,7 @@ Both desktop installers bundle their own Python runtime, so staff do not need Py
 | Platform | Install and local storage |
 |---|---|
 | **Windows** | Windows 10 or 11 (64-bit x64). [Download Conceptions-Setup.exe](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions-Setup.exe) and run it; it installs per user with **no administrator rights**. App data stays in `%LOCALAPPDATA%\ai.instats.conceptions\` (outside the roaming profile). Uninstall from **Settings → Apps**; saved work stays unless **Delete the application data** is ticked. The installed app is checked on Windows Server 2022, not yet on a Windows 11 PC. |
-| **Mac** | Apple silicon (M1 or later, macOS 14 or later; Intel Macs are not supported). [Download Conceptions.dmg](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions.dmg) (signed and notarized), open it and drag **Conceptions** to **Applications** (or to `~/Applications` if `/Applications` is locked). App data stays in `~/Library/Application Support/Conceptions/` (launcher logs and fallback reports in `~/Library/Application Support/ai.instats.conceptions/`). |
+| **Mac** | Apple silicon (M1 or later, macOS 14 or later; Intel Macs are not supported). [Download Conceptions.dmg](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions.dmg) (signed and notarized), open it, and drag **Conceptions** to **Applications** (or to `~/Applications` if `/Applications` is locked). App data stays in `~/Library/Application Support/Conceptions/` (launcher logs and fallback reports in `~/Library/Application Support/ai.instats.conceptions/`). |
 
 Under the [Conceptions Noncommercial License](../../LICENSE), a qualifying university may deploy unmodified copies internally to its staff, students, and appointed researchers, including on managed devices, provided notices remain intact and users receive the license terms.
 
@@ -65,13 +65,13 @@ Questions about institutional deployment or permission can be sent to [conceptio
 
 Open the **Workflows** tab to run a saved multi-step task with one form and produce a checked Word, web-page, or desktop **PDF** report. Five [workflows](../USER-GUIDE.md#workflows) come with the app:
 
-- **Research environment** gathers grants, outputs, partners and gaps for a university and topic beside comparison universities.
+- **Research environment** gathers grants, outputs, partners, and gaps for a university and topic beside comparison universities.
 - **Funding options for a topic** compares funders and schemes and lists open calls separately.
 - **Strengths beside other universities** compares universities’ publication shares by field in two periods and names the fields where your share is higher.
 - **Partners on a topic** shows which organizations already publish with your university on a topic, and which active ones do not yet.
-- **Track record for a call** assembles one researcher’s papers, grants, local career details, checks before sending and a full appendix.
+- **Track record for a call** assembles one researcher’s papers, grants, local career details, checks before sending, and a full appendix.
 
-You can also make your own, share them and set rules for the office:
+You can also make your own, share them, and set rules for the office:
 
 - **Turn finished work into a workflow:** After a finished request in **Chat** or **Intelligence**, choose **Make this a workflow** under the answer. Review the steps, choose which values stay fixed and which are asked each time, and choose **Save** without running anything.
 - **Set office rules once:** Open **Workflows → Office rules** to set shared years, comparison universities, paragraph word length, required section headings, and a `.docx` Word template. Updated rules apply to future runs of workflows that use them. Earlier saved reports stay as they were.

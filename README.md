@@ -77,7 +77,7 @@ Read [Data and checks](docs/for-users/DATA-AND-CHECKS.md) for every source, how 
 
 [Contact Instats](https://instats.ai) for written permission before business use or paid consulting.
 
-**Mac** (Apple silicon, M1 or later, macOS 14 or later; Intel Macs are not supported). Review the [free use terms](LICENSE) before downloading. Download [Conceptions.dmg](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions.dmg), open the disk image and drag Conceptions to Applications. Open Conceptions from Applications. Conceptions is signed and notarized. If macOS asks whether to open an app downloaded from the Internet, choose **Open**. Conceptions opens in its own window, with standard Mac menus and full screen. Press any key to skip the opening. Choose **Tour → Tour of Conceptions** for a tour of the highlights that ends with an example report. Open **Help → Conceptions Help** for the guide offline.
+**Mac** (Apple silicon, M1 or later, macOS 14 or later; Intel Macs are not supported). Review the [free use terms](LICENSE) before downloading. Download [Conceptions.dmg](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions.dmg), open the disk image, and drag Conceptions to Applications. Open Conceptions from Applications. Conceptions is signed and notarized. If macOS asks whether to open an app downloaded from the Internet, choose **Open**. Conceptions opens in its own window, with standard Mac menus and full screen. Press any key to skip the opening. Choose **Tour → Tour of Conceptions** for a tour of the highlights that ends with an example report. Open **Help → Conceptions Help** for the guide offline.
 
 **Windows** (Windows 10 or 11, 64-bit x64). Review the [free use terms](LICENSE) before downloading. Download [Conceptions-Setup.exe](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions-Setup.exe) and run it under your own account; it needs no administrator rights. Stay online during setup so it can download WebView2 if needed. Open Conceptions from the **Start menu**. The installed app is checked on Windows Server 2022, not yet on a Windows 11 PC.
 
@@ -97,7 +97,7 @@ Conceptions is free for personal, noncommercial use and for the noncommercial wo
 
 Business use, including internal evaluation, and paid consulting require prior written permission from Instats Holdings Pty Ltd. Optional services may cost extra.
 
-See [NOTICE](NOTICE) for trademarks and source terms, and [third-party notices](THIRD-PARTY-NOTICES.md) for the software, data, fonts and optional model.
+See [NOTICE](NOTICE) for trademarks and source terms, and [third-party notices](THIRD-PARTY-NOTICES.md) for the software, data, fonts, and optional model.
 
 [Review the free use terms](LICENSE) before downloading.
 

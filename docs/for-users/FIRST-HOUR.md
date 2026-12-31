@@ -15,7 +15,7 @@ Review the [free use terms](../../LICENSE) before installing. Conceptions is fre
 2. **On Windows** (Windows 10 or 11, 64-bit x64): [download Conceptions-Setup.exe](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions-Setup.exe) and run it. The installer installs for your account only and requires no administrator rights. Stay online during setup so it can download WebView2 if needed. Open **Conceptions** from the **Start menu**. The installed app is checked on Windows Server 2022, not yet on a Windows 11 PC.
 3. Click or press any key to skip the opening screen.
 
-**What should be on screen:** The Conceptions window with the navy top bar (**Conceptions · Powered by instats.ai**), the search box with **Keyword** and **Grants** selected, **Try an example question** cards, and **See an example**. Choose any of the six **Try an example question** cards, such as **Networks** to see who Yale works with on back pain, **Compare** to compare economics departments across UK universities on publications, citations and grant funding, or **Workflow** to write a report on UCLA's environment for influenza research and make it repeatable for any topic.
+**What should be on screen:** The Conceptions window with the navy top bar (**Conceptions · Powered by instats.ai**), the search box with **Keyword** and **Grants** selected, **Try an example question** cards, and **See an example**. Choose any of the six **Try an example question** cards, such as **Networks** to see who Yale works with on back pain, **Compare** to compare economics departments across UK universities on publications, citations, and grant funding, or **Workflow** to write a report on UCLA's environment for influenza research and make it repeatable for any topic.
 
 **If it is not:** Reopen the app. If a message mentions port 8765, close the program using that port and try again; if the problem continues, restart your computer. Without an internet connection, choose **See an example** to explore bundled results offline. [Install the app and run your first search](../USER-GUIDE.md#install-the-app-and-run-your-first-search)
 
@@ -107,11 +107,11 @@ Choose **Classifications** above the results or beside the selection count to gr
 1. Press `F1` or choose **Help → Conceptions Help** (or **Details → How this works** on any view) to open the guide at the section for what is on screen. Help works offline and leaves your search results and ticked records untouched.
 2. Type a few words in Help to search another topic, choose **All sections** to browse, or press `Escape` to return focus to the control you were using.
 3. Choose **Tour → Tour of Conceptions** (or **Tour this tab**) anytime for short steps on your current results or an example.
-4. If something goes wrong, choose **Report a bug** at the foot of **Chat** or under **Account → Report a bug**. Your email app opens a draft with technical details and room to say what happened. It never includes your search words, pasted abstracts, keys or messages. [Report a bug](../USER-GUIDE.md#report-a-bug)
+4. If something goes wrong, choose **Report a bug** at the foot of **Chat** or under **Account → Report a bug**. Your email app opens a draft with technical details and room to say what happened. It never includes your search words, pasted abstracts, keys, or messages. [Report a bug](../USER-GUIDE.md#report-a-bug)
 
 **What should be on screen:** The offline Help panel opened to the matching section, with working search and section navigation. Saved searches (**Account → My searches**), saved results (**Account → Saved results**), and your chosen text size remain when you quit and reopen Conceptions.
 
-**If it is not:** When Help is unsure which section fits your words, it lists **Closest sections** above **All sections**. Pick one, browse them all or try another phrase. You can also ask Chat or Intelligence any how-to question (such as "How do I see who funds a university?") to read the guide's steps and open the view directly.
+**If it is not:** When Help is unsure which section fits your words, it lists **Closest sections** above **All sections**. Pick one, browse them all, or try another phrase. You can also ask Chat or Intelligence any how-to question (such as "How do I see who funds a university?") to read the guide's steps and open the view directly.
 
 | Task | Mac | Windows |
 |---|---|---|
