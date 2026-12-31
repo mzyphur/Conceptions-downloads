@@ -1,17 +1,26 @@
-/* Every page reads without this. It names the visitor's computer on the download button, marks the part being read,
-   and finds words on a long page. */
+/* The home menu, the current section and the word finder on long pages. */
 (function () {
   var all = function (what, from) { return [].slice.call((from || document).querySelectorAll(what)); };
-  var button = document.querySelector("[data-download]");
-  if (button) {
-    var agent = navigator.userAgent, system = /Windows NT/.test(agent) ? "windows"
-      : /Macintosh/.test(agent) && navigator.maxTouchPoints < 2 ? "mac" : "";
-    if (system) {
-      button.href = button.dataset[system];
-      button.textContent = "Download for " + (system === "mac" ? "Mac" : "Windows");
-      all("[data-for]").forEach(function (one) { one.hidden = one.dataset.for !== system; });
-      all("[data-other]").forEach(function (one) { one.hidden = false; });
-    }
+  var toggle = document.querySelector(".home-toggle");
+  if (toggle) {
+    var nav = toggle.closest("nav");
+    function closeMenu() { toggle.setAttribute("aria-expanded", "false"); }
+    toggle.addEventListener("click", function () {
+      toggle.setAttribute("aria-expanded", String(toggle.getAttribute("aria-expanded") !== "true"));
+    });
+    document.addEventListener("click", function (event) {
+      if (!nav.contains(event.target) || event.target.closest("a")) closeMenu();
+    });
+    document.addEventListener("focusin", function (event) {
+      if (!nav.contains(event.target)) closeMenu();
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+        closeMenu();
+        toggle.focus();
+      }
+    });
+    matchMedia("(max-width:1020px)").addEventListener("change", closeMenu);
   }
 
   var rail = document.querySelector(".rail"), main = document.getElementById("main");
@@ -140,6 +149,73 @@
     if (event.key === "Enter") {
       if (timer) search();
       if (list.firstChild) list.firstChild.firstChild.click();
+    }
+  });
+})();
+
+(function () {
+  const box = document.querySelector(".why-search");
+  if (!box) return;
+  const page = box.closest("main");
+  box.hidden = false;
+  const input = box.querySelector("input");
+  const count = box.querySelector(".found-count");
+  let matches = [], current = -1;
+  function select(index) {
+    if (current >= 0) matches[current].classList.remove("current");
+    current = index;
+    const hit = matches[index];
+    hit.classList.add("current");
+    count.textContent = (index + 1) + " of " + matches.length;
+    const rect = hit.getBoundingClientRect();
+    const edge = box.getBoundingClientRect();
+    const behind = rect.right > edge.left && rect.top < edge.bottom + 36 && rect.bottom > edge.top;
+    if (behind || rect.top < 8 || rect.bottom > window.innerHeight - 8) {
+      hit.scrollIntoView({block:"center"});
+    }
+  }
+  function find() {
+    for (const hit of matches) hit.replaceWith(hit.textContent);
+    page.normalize();
+    matches = [];
+    current = -1;
+    count.textContent = "";
+    const query = input.value.trim().toLowerCase();
+    if (!query) return;
+    const walker = document.createTreeWalker(page, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) {
+      if (!box.contains(walker.currentNode)) nodes.push(walker.currentNode);
+    }
+    for (const node of nodes) {
+      const text = node.data.toLowerCase();
+      let offset = 0, at = text.indexOf(query);
+      if (at < 0) continue;
+      const fragment = document.createDocumentFragment();
+      while (at >= 0) {
+        const hit = document.createElement("mark");
+        hit.textContent = node.data.slice(at, at + query.length);
+        fragment.append(node.data.slice(offset, at), hit);
+        matches.push(hit);
+        offset = at + query.length;
+        at = text.indexOf(query, offset);
+      }
+      fragment.append(node.data.slice(offset));
+      node.replaceWith(fragment);
+    }
+    if (matches.length) select(0);
+    else count.textContent = "Nothing found";
+  }
+  input.addEventListener("input", find);
+  input.addEventListener("keydown", function (event) {
+    if (event.isComposing) return;
+    if (event.key === "Escape") {
+      event.preventDefault();
+      input.value = "";
+      find();
+    } else if (event.key === "Enter" && matches.length) {
+      event.preventDefault();
+      select((current + 1) % matches.length);
     }
   });
 })();
