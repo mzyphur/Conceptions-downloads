@@ -60,7 +60,7 @@ table:has(tr>:nth-child(5)) th,table:has(tr>:nth-child(5)) td{padding:2pt 3pt}
 table:has(tr>:nth-child(8)),table:has(tr>:nth-child(8)) thead th{font-size:7pt}
 table.tight td.short,table.tight th.short,table.tighter td.nw,table.tighter th.nw{white-space:normal}
 }
-/* The look of the public website. Colors, type and tables come first from backend/document_style.py. */
+/* The look of the public website. Colors, type, and tables come first from backend/document_style.py. */
 :root{--wide:81rem;--gap:clamp(1rem,4vw,3rem);
 --blue:#00547b;--shadow:0 12px 36px rgba(0,45,65,.10);
 /* Where stars may stand: beside the text column, never behind it. */
@@ -102,7 +102,7 @@ transform:rotate(45deg) translate(-.08em,.08em)}
 
 .home h2{letter-spacing:-.022em;text-wrap:balance;font-size:clamp(1.75rem,2.5vw,2.25rem);line-height:1.14;font-weight:700;margin:0}
 .shot{margin:0;display:block}
-/* A picture is a link to itself in full. A part of it fills the frame: --x, --y, --w and --h are shares of the picture,
+/* A picture is a link to itself in full. A part of it fills the frame: --x, --y, --w, and --h are shares of the picture,
    on a wide screen --dx and so on, on a phone --px and so on. */
 .shot a{--x:var(--dx);--y:var(--dy);--w:var(--dw);--h:var(--dh);aspect-ratio:calc(var(--w)*var(--r)/var(--h))}
 .shot img{width:calc(100%/var(--w));max-width:none;transform:translate(calc(-100%*var(--x)),calc(-100%*var(--y)))}
@@ -110,7 +110,7 @@ transform:rotate(45deg) translate(-.08em,.08em)}
 .shot a:hover{box-shadow:0 0 0 2px var(--teal),var(--shadow)}
 .shot a:focus-visible{outline-offset:3px}
 .shot img{display:block;height:auto}
-.idea-copy p{font-size:1.125rem;line-height:1.56;margin:1rem 0 1.35rem;max-width:65ch;color:var(--ink);text-wrap:pretty}
+.idea-copy p{font-size:medium;line-height:1.5625;margin:1rem 0 1.35rem;max-width:65ch;color:var(--ink);text-wrap:pretty}
 .band{padding-block:clamp(3.5rem,5.5vw,5rem)}
 
 /* One night sky holds the answers and how they are checked. The stars stand at its edges. */
@@ -188,7 +188,7 @@ left:0;right:0;height:2px;background:#a2e6ff}
 .home-toggle{display:none}
 .home-header :focus-visible,.opening :focus-visible{outline:3px solid #9ce6ff;outline-offset:5px}
 
-/* The sky starts at the top of the page. Clear space around the logo, words and download links. */
+/* The sky starts at the top of the page. Clear space around the logo, words, and download links. */
 .opening{position:relative;isolation:isolate;text-align:center;padding:clamp(30px,4.4vh,55px) 0 5vw;
 --nav-height:calc(clamp(62px,7.4vh,76px) + 1px);
 background:radial-gradient(56rem 30rem at 50% calc(24rem - var(--nav-height)),#023a52,transparent 78%),var(--sky)}
@@ -513,3 +513,143 @@ html{scroll-padding-top:4rem}.doc{padding-top:2rem}
 .footer-links{grid-template-columns:1fr 1fr}.system .fits{min-height:0}
 .button{padding:.95rem 1.35rem}
 }
+
+/* Each feature pairs the full view with a detail from the marked area. */
+.idea .records :where(.pane,.study,.locator) {--cx:var(--dx);--cy:var(--dy);--cw:var(--dw);--ch:var(--dh)}
+.idea .shot.records {width:100%;min-width:0;margin-inline:auto}
+#report .shot.records {max-width:none}
+.idea .records a.inspect, #ask .records a.inspect {
+  display:block;aspect-ratio:auto;overflow:visible;text-decoration:none;
+  box-shadow:none;border-radius:10px;cursor:zoom-in
+}
+.idea .records .pane {
+  display:block;position:relative;overflow:hidden;
+  aspect-ratio:var(--cw) / var(--ch);border-radius:9px;background:white;
+  box-shadow:0 0 0 1px var(--line-strong),var(--shadow)
+}
+.idea .records .pane img {
+  display:block;position:absolute;left:0;top:0;width:calc(100000% / var(--cw));height:auto;
+  transform:translate(calc(-.1% * var(--cx)),calc(-100% * var(--cy) / var(--full)))
+}
+.idea .records .key {
+  display:flex;align-items:center;justify-content:space-between;gap:.8rem;
+  padding-top:1rem;color:var(--muted);font-size:.8125rem;font-weight:500;line-height:1.4
+}
+.idea .records .expand {
+  display:inline-flex;align-items:center;gap:.4rem;flex:none;font-weight:600;color:var(--blue)
+}
+.idea .records .inspect:is(:hover,:focus-visible) .expand {text-decoration:underline;text-underline-offset:4px}
+#ask .records .key {color:#dcf0f6}
+#ask .records .expand {color:var(--mint)}
+@media(max-width:36rem){
+  .idea .records .key {font-size:.75rem;padding-top:.8rem}
+  .idea .records .pane {border-radius:7px}
+  .idea .records .pane, .idea .records .study, .idea .records .locator {
+    --cx:var(--nx);--cy:var(--ny);--cw:var(--nw);--ch:var(--nh)
+  }
+}
+dialog.image-view {position:fixed;inset:0;margin:auto;width:96vw;max-width:96vw;max-height:96vh;
+  max-height:96dvh;background:var(--navy);border:0;padding:0;border-radius:10px;color:white}
+dialog.image-view::backdrop {background:rgba(0,30,44,.86)}
+.image-view .actions {display:flex;justify-content:flex-end;align-items:center;gap:.35rem;padding:.35rem}
+.image-view :is(button,a) {display:grid;place-items:center;min-height:44px;padding:0 .65rem;
+  font:600 .875rem/1.2 Montserrat,sans-serif;color:white;border:0;background:none;cursor:pointer;border-radius:6px}
+.image-view a {margin-right:auto;color:var(--mint)}
+.image-view button:hover {background:var(--blue)}
+.image-view :focus-visible {outline-color:var(--mint);outline-offset:-2px}
+.image-view .sheet {overflow:auto;overscroll-behavior:contain;max-height:calc(96vh - 4rem);max-height:calc(96dvh - 4rem)}
+.image-view img {display:block;margin:auto;width:100%;object-fit:contain;max-height:inherit}
+.image-view .large img {max-width:none;width:auto;max-height:none}
+
+.idea .records .study {display:block;position:relative;isolation:isolate}
+.idea .records .supplement {display:none}
+@media(max-width:36rem){
+ .idea .records .supplement {display:block;margin-top:12px}
+}
+.idea .records .overview {width:76%;margin-inline:auto;aspect-ratio:auto}
+.idea .records .overview picture {display:block}
+.idea .records .pane.overview img {position:static;width:100%;height:auto;transform:none}
+.idea .records .locator {
+  position:absolute;left:calc(var(--cx) * .1%);top:calc(var(--cy) * 100% / var(--full));
+  width:calc(var(--cw) * .1%);height:calc(var(--ch) * 100% / var(--full));
+  box-shadow:inset 0 0 0 2px var(--teal),0 0 0 1px white,0 0 0 100vmax rgba(0,39,53,.09);
+  border-radius:4px
+}
+.idea .records .bridge {
+  display:block;position:absolute;inset:0;z-index:-1;
+  background:var(--line-strong);opacity:.65;
+  clip-path:polygon(calc(12% + var(--cx) * .076%) 0,calc(12% + (var(--cx) + var(--cw)) * .076%) 0,100% 100%,0 100%)
+}
+.idea .records .study-connector {
+  position:relative;display:block;height:clamp(1.1rem,2.5vw,2.3rem)
+}
+.idea .records .detail {width:100%;box-shadow:0 0 0 1.5px var(--teal),var(--shadow)}
+#ask .records .bridge {background:var(--mint);opacity:.35}
+#report .records .study,#ask .records .study {
+  display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);
+  gap:1.5rem;align-items:center
+}
+:is(#report,#ask) .records .overview {width:100%}
+:is(#report,#ask) .records .study-connector {position:absolute;left:calc(53.704% - .81rem);width:1.5rem;height:100%}
+:is(#report,#ask) .records .bridge {clip-path:polygon(0 39%,100% 0,100% 100%,0 61%)}
+@media(max-width:36rem){
+  #report .records .study,#ask .records .study {display:block}
+  :is(#report,#ask) .records .overview {width:76%}
+  :is(#report,#ask) .records .study-connector {position:relative;left:auto;width:auto;height:1.1rem}
+  :is(#report,#ask) .records .bridge {
+    clip-path:polygon(calc(12% + var(--cx) * .076%) 0,calc(12% + (var(--cx) + var(--cw)) * .076%) 0,100% 100%,0 100%)
+  }
+}
+
+:is(#place,#outcomes,#compare) .records {container-type:inline-size}
+:is(#place,#outcomes,#compare) .records .locator {
+  box-shadow:inset 0 0 0 2px var(--teal),0 0 0 1px white
+}
+.idea .app-path {
+  display:flex;align-items:center;justify-content:center;gap:.8rem;
+  width:fit-content;max-width:100%;margin:0 auto 1rem;padding:.55rem .9rem;
+  border-radius:10px;background:white;color:var(--blue);
+  box-shadow:0 0 0 1px var(--line-strong),var(--shadow);
+  font-size:.875rem;line-height:1.4;font-weight:600
+}
+.records .app-path .menu-slice {
+  display:block;position:relative;overflow:hidden;
+  width:var(--size);max-width:100%;aspect-ratio:var(--sw) / var(--sh)
+}
+.records .app-path .menu-slice::before {
+  content:"";position:absolute;top:0;left:0;
+  width:calc(100% * var(--iw) / var(--sw));height:calc(100% * var(--ih) / var(--sh));
+  background:var(--capture) 0 0 / 100% 100% no-repeat;
+  transform:translate(calc(-100% * var(--sx) / var(--iw)),calc(-100% * var(--sy) / var(--ih)))
+}
+.records .app-path .destination {display:flex;align-items:center;gap:.6rem;white-space:nowrap}
+.records .app-path svg {flex:none;color:var(--teal)}
+#outcomes .records .overview {width:76%;background:#f7fafb}
+#outcomes .records .overview .slice {
+  display:block;aspect-ratio:var(--w) / var(--h);
+  background:var(--capture) no-repeat;
+  background-size:calc(136600% / var(--w)) calc(76800% / var(--h));
+  background-position:var(--x,0%) calc(100% * var(--y) / (768 - var(--h)))
+}
+#outcomes .records .tabs {--w:1366;--h:107;--y:109}
+#outcomes .records .toolbar {display:flex;align-items:center;justify-content:space-between;margin:1% 2.25% 1.5%}
+#outcomes .records .grants {--w:353;--h:34;--y:301;--x:calc(3000% / 1013);width:35.3%}
+#outcomes .records .controls {--w:399;--h:55;--y:232;--x:calc(93500% / 967);width:39.9%}
+#outcomes .records .chart {display:block;position:relative;width:66%;margin:auto}
+#outcomes .records .locator {inset:0;width:auto;height:auto;box-shadow:inset 0 0 0 1.5px var(--teal)}
+#outcomes .records .bridge {clip-path:polygon(24.92% 0,75.08% 0,100% 100%,0 100%)}
+#outcomes .records .detail {aspect-ratio:auto}
+#outcomes .records .detail picture {display:block}
+#outcomes .records .detail img {position:static;width:100%;height:auto;transform:none}
+@container (max-width:37rem) {
+  .idea .app-path {flex-direction:column;gap:.45rem;padding:.4rem .75rem .6rem}
+  .records .app-path > svg {display:none}
+  .records .app-path .destination {gap:.35rem}
+}
+@container (max-width:24rem) {
+  #compare .records .key {flex-wrap:wrap;gap:.5rem}
+  #compare .records .expand {margin-left:auto}
+}
+#place .records {--capture:url("images/full-idea.png");--iw:2880;--ih:2160}
+#outcomes .records {--capture:url("images/outcomes-nav.png");--iw:1366;--ih:768}
+#compare .records {--capture:url("images/screenshot-money-shared-1800.webp");--iw:1800;--ih:836}
