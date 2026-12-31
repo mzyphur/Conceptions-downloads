@@ -146,6 +146,7 @@ Conceptions 3.0 runs on Windows as well as Mac. You can start with a research id
 
 ### Getting around and finding help
 
+- **Website and guide update, 31 December.** The home page uses magnified details to show where to find each feature. The published guides use consistent punctuation in lists. Source builds include a refreshed Help index. The signed installers are unchanged.
 - Use **Back** and **Forward** beside the tabs to return to your place in a list while keeping your selections and running searches.
 - Open **Earlier searches** to revisit searches from this session. If you quit during a search, choose **Run search** at the next start to run it again.
 - Choose **Tour → Tour of Conceptions** to see examples of finished work, including a report you can open.
