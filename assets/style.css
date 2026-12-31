@@ -194,7 +194,9 @@ left:0;right:0;height:2px;background:#a2e6ff}
 background:radial-gradient(56rem 30rem at 50% calc(24rem - var(--nav-height)),#023a52,transparent 78%),var(--sky)}
 .opening::before{
   --header:72px;
-  --clearance:1.075;
+  --extra: 0.25;
+  --clearance: calc(1.075 * (1 + var(--extra)));
+  --crop: max(0px, 62.5vw + 100% / var(--extra));
   --side:max(3vw,calc(50% - clamp(26.5rem,33vw,29rem) * var(--clearance)));
   --logo:max(0px,50vw - clamp(328px,26vw,380px) * var(--clearance));
   --below:calc(min(43vw,610px) + 5vw);
@@ -209,7 +211,9 @@ background:radial-gradient(56rem 30rem at 50% calc(24rem - var(--nav-height)),#0
   inset:calc(-1 * var(--header)) 0 0;
   z-index:-1;
   pointer-events:none;
-  background:url("sky.svg") 50% 0 / cover no-repeat;
+  background:url("sky.svg") no-repeat;
+  background-size: 125% 125%;
+  background-position: 50% calc(60% + var(--crop) * (.5 - .1 * var(--extra)));
   mask-image:linear-gradient(transparent calc(var(--header) + 16px),#000 9rem,#000 calc(100% - 24px),transparent),
        radial-gradient(ellipse var(--logo) 76px at 0% var(--level),#000 78%,transparent 100%),
        radial-gradient(ellipse var(--logo) 76px at 100% var(--level),#000 78%,transparent 100%),
