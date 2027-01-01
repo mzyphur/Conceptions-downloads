@@ -81,7 +81,7 @@ Read [Data and checks](docs/for-users/DATA-AND-CHECKS.md) for every source, how 
 
 **Windows** (Windows 10 or 11, 64-bit x64). Review the [free use terms](LICENSE) before downloading. Download [Conceptions-Setup.exe](https://github.com/mzyphur/Conceptions-downloads/releases/latest/download/Conceptions-Setup.exe) and run it under your own account; it needs no administrator rights. Stay online during setup so it can download WebView2 if needed. Open Conceptions from the **Start menu**. The installed app is checked on Windows Server 2022, not yet on a Windows 11 PC.
 
-Latest version: Conceptions 3.0.0, released 30 December 2026. [Release notes](https://github.com/mzyphur/Conceptions-downloads/releases/tag/v3.0.0)
+Latest version: Conceptions 3.0.0, released 31 December 2026. [Release notes](https://github.com/mzyphur/Conceptions-downloads/releases/tag/v3.0.0)
 
 ## Join us
 
