@@ -91,6 +91,16 @@ As you use Conceptions, you'll think of more it could do: search the funders and
 
 If something goes wrong, choose **Report a bug** under Chat or in the **Account** menu. It opens an email draft for you to check and send, without your search words or keys.
 
+## How we're designing for larger searches
+
+**3.1 is in development.** Imagine comparing departments while a grant plan runs. In the 3.1 design, you can close either view, return through **Results**, and stop one task while the other continues. A citation should always take you back to the evidence you saw, even if a source updates the record later.
+
+**For 3.2, we're exploring how to keep large searches responsive on a laptop.** Our first choice is a private SQLite database for each session. Results can share identical records, and only the pages you need have to stay in memory. Saving a comparison should keep just that comparison and its evidence.
+
+Why consider a second database? On one Mac, three queries over 500,000 simulated rows took about 49 milliseconds with indexed SQLite. Loading DuckDB, copying the columns, and running the same three queries took about 298 milliseconds. On repeat, DuckDB took 11 milliseconds and SQLite took 45. Building the SQLite indexes took about 550 milliseconds up front. These are local query tests. Opening a chart in the app also takes time to prepare and draw it.
+
+We'll revisit DuckDB if repeated analysis becomes a bottleneck. We're also comparing ways to suggest research fields. Accuracy comes first. To compare speed fairly, we need the same records, a quiet computer, and checks for memory pressure and heat.
+
 ## License
 
 Conceptions is free for personal, noncommercial use and for the noncommercial work of universities, nonprofits, charities, and governments, including teaching, research, grant development, research management, and internal administration. Universities may deploy unmodified copies internally to their staff, students, and appointed researchers. Nonprofits, charities, and governments may deploy them to their staff and volunteers. All of them keep the notices and give users the license terms. Industry sponsorship is compatible with free university use when the university retains academic control and the right to publish, subject to the [Conceptions Noncommercial License](LICENSE).
